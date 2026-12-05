@@ -19,20 +19,24 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: Otomatik Proje Bul ve Derle
+    - name: ZIP Arşivini Otomatik Aç ve Derle
       run: |
-        # Hesh veya başka bir klasörün içinde build.gradle.kts arayıp o dizine geçelim
-        TARGET_DIR=$(find . -name "build.gradle.kts" -not -path "*/.*" -exec dirname {} \; | head -n 1)
-        
-        if [ -z "$TARGET_DIR" ]; then
-          echo "Hata: build.gradle.kts bulunamadı!"
-          exit 1
+        # Eğer depoda zip dosyası varsa onu bulup açalım
+        if [ -f "TurkiyeAnsiklopedisi.zip" ]; then
+          unzip -q TurkiyeAnsiklopedisi.zip
         fi
         
-        echo "Bulunan proje klasörü: $TARGET_DIR"
-        cd "$TARGET_DIR"
+        # Proje klasörünü bulalım
+        PROJECT_DIR=$(find . -maxdepth 2 -name "app" -type d | head -n 1 | xargs dirname)
         
-        # Derleme adımları
+        if [ -z "$PROJECT_DIR" ] || [ "$PROJECT_DIR" = "." ]; then
+          # Eğer proje doğrudan kök dizindeyse
+          PROJECT_DIR="."
+        fi
+        
+        echo "Çalışılacak dizin: $PROJECT_DIR"
+        cd "$PROJECT_DIR"
+        
         chmod +x gradlew || true
         if [ -f "gradlew" ]; then
           ./gradlew assembleDebug
