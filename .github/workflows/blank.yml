@@ -19,12 +19,25 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: Gradle Wrapper Yetkisini Ayarla
-      run: chmod +x gradlew || true
-
-    - name: Debug APK Derle
+    - name: Proje Klasörünü Bul ve Derle
       run: |
+        # Proje dosyalarının saklandığı doğru klasörü otomatik tespit et
+        BUILD_DIR=""
+        if [ -f "build.gradle.kts" ] || [ -f "build.gradle" ]; then
+          BUILD_DIR="."
+        elif [ -d "TurkiyeAnsiklopedisi" ]; then
+          BUILD_DIR="TurkiyeAnsiklopedisi"
+        else
+          # İç içe klasörleri ara
+          BUILD_DIR=$(find . -maxdepth 2 -name "build.gradle*" -exec dirname {} \; | head -n 1)
+        fi
+
+        echo "Bulunan çalışma dizini: $BUILD_DIR"
+        cd "$BUILD_DIR"
+
+        # Derleme işlemi
         if [ -f "gradlew" ]; then
+          chmod +x gradlew
           ./gradlew assembleDebug
         else
           gradle assembleDebug
@@ -34,5 +47,5 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: turkiye-ansiklopedisi-apk
-        path: app/build/outputs/apk/debug/app-debug.apk
+        path: "**/app/build/outputs/apk/debug/app-debug.apk"
         
