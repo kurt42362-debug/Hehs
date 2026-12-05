@@ -20,11 +20,8 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: Gradle Wrapper Yetkisini Ayarla
-      run: chmod +x gradlew
-
-    - name: Debug APK Derle
-      run: ./gradlew assembleDebug
+    - name: Doğrudan Gradle ile Debug APK Derle
+      run: gradle assembleDebug
 
     - name: APK Dosyasını Kaydet ve İndirilebilir Yap
       uses: actions/upload-artifact@v4
