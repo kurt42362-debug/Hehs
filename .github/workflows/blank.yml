@@ -3,34 +3,41 @@ name: Android APK Build
 on:
   push:
     branches: [ "main", "master" ]
-  pull_request:
-    branches: [ "main", "master" ]
+  workflow_dispatch:
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    
-    # Proje dosyalarının bulunduğu klasörü çalışma dizini olarak tanıtıyoruz
-    defaults:
-      run:
-        working-directory: TurkiyeAnsiklopedisi
+    build:
+      runs-on: ubuntu-latest
 
-    steps:
-    - name: Projeyi Kopyala (Checkout)
-      uses: actions/checkout@v4
+      steps:
+      - name: Projeyi Kopyala (Checkout)
+        uses: actions/checkout@v4
 
-    - name: JDK 17 Kurulumu
-      uses: actions/setup-java@v4
-      with:
-        distribution: 'temurin'
-        java-version: '17'
+      - name: JDK 17 Kurulumu
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
 
-    - name: Debug APK Derle
-      run: gradle assembleDebug
+      - name: Gradle Wrapper Yetkisini Ayarla
+        run: |
+          if [ -f "gradlew" ]; then
+            chmod +x gradlew
+          else
+            gradle wrapper
+          fi
 
-    - name: APK Dosyasını Kaydet ve İndirilebilir Yap
-      uses: actions/upload-artifact@v4
-      with:
-        name: turkiye-ansiklopedisi-apk
-        path: TurkiyeAnsiklopedisi/app/build/outputs/apk/debug/app-debug.apk
-        
+      - name: Debug APK Derle
+        run: |
+          if [ -f "gradlew" ]; then
+            ./gradlew assembleDebug
+          else
+            gradle assembleDebug
+          fi
+
+      - name: APK Dosyasını İndirilebilir Olarak Kaydet
+        uses: actions/upload-artifact@v4
+        with:
+          name: turkiye-ansiklopedisi-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          
