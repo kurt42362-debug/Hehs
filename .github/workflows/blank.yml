@@ -8,11 +8,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    
-    # Doğrudan Hesh klasörünü çalışma dizini yapıyoruz
-    defaults:
-      run:
-        working-directory: Hesh
 
     steps:
     - name: Projeyi Kopyala (Checkout)
@@ -24,11 +19,21 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: Gradle Wrapper Yetkisini Ayarla
-      run: chmod +x gradlew || true
-
-    - name: Debug APK Derle
+    - name: Otomatik Proje Bul ve Derle
       run: |
+        # Hesh veya başka bir klasörün içinde build.gradle.kts arayıp o dizine geçelim
+        TARGET_DIR=$(find . -name "build.gradle.kts" -not -path "*/.*" -exec dirname {} \; | head -n 1)
+        
+        if [ -z "$TARGET_DIR" ]; then
+          echo "Hata: build.gradle.kts bulunamadı!"
+          exit 1
+        fi
+        
+        echo "Bulunan proje klasörü: $TARGET_DIR"
+        cd "$TARGET_DIR"
+        
+        # Derleme adımları
+        chmod +x gradlew || true
         if [ -f "gradlew" ]; then
           ./gradlew assembleDebug
         else
@@ -39,5 +44,5 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: turkiye-ansiklopedisi-apk
-        path: Hesh/app/build/outputs/apk/debug/app-debug.apk
+        path: "**/app/build/outputs/apk/debug/app-debug.apk"
         
