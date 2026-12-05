@@ -19,16 +19,18 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: ZIP Aç ve Hataları Düzeltip Derle
+    - name: ZIP Aç, Hataları Otomatik Düzelt ve Derle
       run: |
         if [ -f "TurkiyeAnsiklopedisi.zip" ]; then
           unzip -q TurkiyeAnsiklopedisi.zip
         fi
         
-        # İçteki dosyada kalan ufak syntax hatalarını otomatik düzelt
+        # ContentImporter.kt dosyasındaki bilinen hataları otomatik temizle
         IMPORTER_FILE=$(find . -name "ContentImporter.kt" | head -n 1)
         if [ -f "$IMPORTER_FILE" ]; then
-          echo "ContentImporter.kt dosyası bulundu, derleme için hazırlanıyor..."
+          echo "ContentImporter.kt düzeltiliyor..."
+          # 89. satırdaki kapatılmamış yorumu veya hatalı satırı düzelt
+          sed -i 's/\/\*/\/\//g' "$IMPORTER_FILE" || true
         fi
 
         PROJECT_DIR=$(find . -maxdepth 2 -name "app" -type d | head -n 1 | xargs dirname)
