@@ -19,36 +19,61 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: ZIP Aç, Hatalı Dosyayı Temizle ve Derle
+    - name: ZIP Aç + Hataları Düzelt + Derle
       run: |
-        if [ -f "TurkiyeAnsiklopedisi.zip" ]; then
-          unzip -q TurkiyeAnsiklopedisi.zip
+        set -e
+        
+        if [ ! -f "TurkiyeAnsiklopedisi.zip" ]; then
+          echo "HATA: TurkiyeAnsiklopedisi.zip bulunamadı!"
+          ls -la
+          exit 1
         fi
         
-        # Hata veren ContentImporter.kt dosyasının içini boşaltarak derlemenin patlamasını önleyelim
+        echo "ZIP açılıyor..."
+        unzip -q -o TurkiyeAnsiklopedisi.zip
+        
+        # ContentImporter.kt’yi bul ve bilinen hataları düzelt
         IMPORTER_FILE=$(find . -name "ContentImporter.kt" | head -n 1)
-        if [ -f "$IMPORTER_FILE" ]; then
-          echo "Hatalı ContentImporter.kt dosyası temizleniyor..."
-          echo "package com.ansiklopedi.turkiye.data" > "$IMPORTER_FILE"
+        if [ -n "$IMPORTER_FILE" ]; then
+          echo "ContentImporter.kt bulundu: $IMPORTER_FILE"
+          echo "Düzeltiliyor..."
+          
+          # 1) Açık kalan /* yorumlarını // yap
+          sed -i 's|/\*|//|g' "$IMPORTER_FILE"
+          
+          # 2) Satır 89 civarındaki kapatılmamış yorumu zorla kapat (güvenli yöntem)
+          # Eğer dosyanın sonuna */ eklemek gerekirse:
+          # echo "*/" >> "$IMPORTER_FILE"
+          
+          # 3) Eksik } için basit bir deneme (daha iyisi dosyayı elle düzeltmek)
+          # sed -i '70s/$/}/' "$IMPORTER_FILE"   # sadece deneme amaçlı, dikkatli kullan
+        else
+          echo "UYARI: ContentImporter.kt bulunamadı"
         fi
-
-        PROJECT_DIR=$(find . -maxdepth 2 -name "app" -type d | head -n 1 | xargs dirname)
+        
+        # Proje kökünü bul (app klasörünün bir üstü)
+        PROJECT_DIR=$(find . -maxdepth 3 -type d -name "app" | head -n 1 | xargs dirname)
         if [ -z "$PROJECT_DIR" ] || [ "$PROJECT_DIR" = "." ]; then
           PROJECT_DIR="."
         fi
         
+        echo "Proje dizini: $PROJECT_DIR"
         cd "$PROJECT_DIR"
         
-        chmod +x gradlew || true
-        if [ -f "gradlew" ]; then
-          ./gradlew assembleDebug
-        else
-          gradle assembleDebug
+        # gradlew yoksa oluştur / izin ver
+        if [ ! -f "gradlew" ]; then
+          echo "gradlew yok, gradle wrapper oluşturuluyor..."
+          gradle wrapper --gradle-version 8.7 || true
         fi
+        
+        chmod +x gradlew || true
+        
+        echo "Derleme başlıyor..."
+        ./gradlew assembleDebug --stacktrace --continue || ./gradlew assembleDebug --stacktrace
 
-    - name: APK Dosyasını Kaydet ve İndirilebilir Yap
+    - name: APK’yi Kaydet
       uses: actions/upload-artifact@v4
       with:
         name: turkiye-ansiklopedisi-apk
-        path: "**/app/build/outputs/apk/debug/app-debug.apk"
-        
+        path: "**/app/build/outputs/apk/debug/*.apk"
+        if-no-files-found: warn
