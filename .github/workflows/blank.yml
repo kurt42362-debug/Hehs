@@ -9,6 +9,11 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    
+    # Proje dosyalarının bulunduğu klasörü çalışma dizini olarak tanıtıyoruz
+    defaults:
+      run:
+        working-directory: TurkiyeAnsiklopedisi
 
     steps:
     - name: Projeyi Kopyala (Checkout)
@@ -20,12 +25,12 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: Doğrudan Gradle ile Debug APK Derle
+    - name: Debug APK Derle
       run: gradle assembleDebug
 
     - name: APK Dosyasını Kaydet ve İndirilebilir Yap
       uses: actions/upload-artifact@v4
       with:
         name: turkiye-ansiklopedisi-apk
-        path: app/build/outputs/apk/debug/app-debug.apk
+        path: TurkiyeAnsiklopedisi/app/build/outputs/apk/debug/app-debug.apk
         
