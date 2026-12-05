@@ -1,0 +1,202 @@
+@id: sozluk-tarih-siyaset
+@category: sozluk
+@title: Tarih ve Siyaset Sözlüğü
+@subtitle: Zor ve önemli kelimeler
+@summary: Osmanlı kurumlarından modern siyasete, hukuktan ekonomiye ansiklopedide sık karşılaşılan zor kelimelerin kısa ve anlaşılır açıklamaları.
+@color: #5A4E7C
+@updated: 2026-12-05
+@version: 1
+@order: 1
+
+# Osmanlı Kurum ve Unvanları
+
+- **Ağa:** Eskiden askerî ve idari görevlere verilen unvan; sonradan büyük toprak sahibi anlamında da kullanıldı.
+
+- **Akçe:** Osmanlı'nın gümüş para birimi.
+
+- **Akıncı:** Düşman topraklarına hızlı akınlar yapan hafif süvari.
+
+- **Ayan:** Taşrada nüfuzlu, yerel yönetime etki eden eşraf.
+
+- **Bedesten:** Kıymetli malların satıldığı kapalı, güvenli çarşı.
+
+- **Beylerbeyi:** Eyaletin başındaki üst düzey yönetici.
+
+- **Berat:** Padişahın bir göreve atamayı veya imtiyaz vermeyi belgeleyen fermanı.
+
+- **Cizye:** Gayrimüslim erkeklerden askerlik yerine alınan vergi.
+
+- **Darphane:** Para basılan yer.
+
+- **Defterdar:** Maliye işlerinden sorumlu üst görevli.
+
+- **Devşirme:** Hristiyan ailelerin çocuklarının toplanıp eğitilerek devlet hizmetine alınması sistemi.
+
+- **Divan-ı Hümayun:** Padişah adına devlet işlerinin görüşüldüğü yüksek kurul.
+
+- **Enderun:** Saray içindeki eğitim ve yönetici yetiştirme okulu.
+
+- **Eyalet:** Osmanlı'nın büyük idari bölümü.
+
+- **Ferman:** Padişah emri.
+
+- **Fetva:** Din hukuku sorusuna müftünün verdiği görüş.
+
+- **Gedik:** Esnaf loncalarında dükkân ve meslek açma hakkı.
+
+- **İltizam:** Vergi gelirinin belli bir bedelle özel kişiye devredilmesi usulü.
+
+- **İskân:** Nüfusu belirli yerlere yerleştirme.
+
+- **Kadı:** Hâkim; ayrıca bulunduğu bölgenin idari işlerine de bakardı.
+
+- **Kanunname:** Padişahın örfî hukuk kuralları.
+
+- **Kapıkulu:** Padişaha doğrudan bağlı maaşlı asker ve görevliler (yeniçeriler, sipahiler vb.).
+
+- **Kaptan-ı Derya:** Donanma komutanı.
+
+- **Kazasker:** Başlıca kadıları denetleyen, ordu ve eyalet hâkimlerinin başı olan görevli.
+
+- **Lonca:** Esnaf ve zanaatkâr örgütü.
+
+- **Miri:** Devlete ait toprak.
+
+- **Muhtesip:** Çarşı ve pazarda ölçü, fiyat ve kalite denetimi yapan görevli.
+
+- **Nişancı:** Padişah adına fermanlara tuğra çeken, yazışmaları yürüten üst görevli.
+
+- **Reaya:** Vergi veren halk.
+
+- **Sadrazam:** Padişahın mutlak vekili; başvezir.
+
+- **Sancak:** Eyaletin alt idari birimi; ayrıca bayrak.
+
+- **Şehzade:** Padişah çocuğu.
+
+- **Şeyhülislam:** En yüksek dinî-hukukî makam.
+
+- **Tapu:** Toprağı işleme hakkı veya bunu belgeleyen belge.
+
+- **Tımar:** Askerî hizmet karşılığı verilen gelir kaynağı (toprak).
+
+- **Tuğra:** Padişahın imza niteliğindeki sembolü.
+
+- **Vakıf:** Hayır amacıyla ayrılan mal; okul, cami, çeşme gibi kurumlar buradan finanse edilirdi.
+
+- **Yeniçeri:** Kapıkulu ocağının piyadesi.
+
+- **Zimmi:** İslam hukukunda Müslüman olmayıp devletin korumasındaki tebaa.
+
+# Siyaset ve Hukuk Terimleri
+
+- **Anayasa:** Devletin temel yapısını ve vatandaşın temel haklarını belirleyen en üst hukuk metni.
+
+- **Barajlı seçim:** Meclise girebilmek için bir partinin aşması gereken asgari oy oranı.
+
+- **Cunta:** Silahlı güçlerin yönetime el koyması sonucu kurulan yönetim.
+
+- **Darbe:** Hükümetin yasa dışı yollarla, zorla devrilmesi.
+
+- **Demokrasi:** Halkın yönetime seçimlerle ve katılımla etkili olduğu sistem.
+
+- **Dokunulmazlık (yasama):** Milletvekilinin kısıtlı koşullarda yargılanmasına ilişkin güvence.
+
+- **Egemenlik:** Devlette en yüksek karar yetkisi; Türkiye'de "kayıtsız şartsız milletindir".
+
+- **Gensoru:** Meclisin hükümet veya bakan hakkında bilgi isteyip siyasi sorumluluğu araştırma yolu.
+
+- **Güven oyu:** Meclisin hükümete desteğini bildirme oylaması.
+
+- **Koalisyon:** Birden çok partinin birlikte kurduğu hükümet.
+
+- **Kuvvetler ayrılığı:** Yasama, yürütme ve yargı yetkilerinin ayrı organlara verilmesi.
+
+- **Laiklik:** Din ve devlet işlerinin ayrılması; din ve vicdan özgürlüğünün güvence altına alınması.
+
+- **Muhtıra:** Ordunun hükümete verdiği yazılı uyarı veya talepler metni.
+
+- **Referandum:** Bir konunun doğrudan halk oylamasına sunulması.
+
+- **Resmî Gazete:** Kanun ve resmî kararların yayımlandığı organ.
+
+- **Kanun Hükmünde Kararname (KHK):** Yürütmenin belirli şartlarda çıkardığı, kanun gücünde düzenleme.
+
+- **Cumhurbaşkanlığı Kararnamesi:** 2018'den itibaren Cumhurbaşkanlığı hükümet sisteminde yürütmenin düzenleme aracı.
+
+- **TBMM:** Türkiye Büyük Millet Meclisi.
+
+- **Anayasa Mahkemesi:** Kanunların anayasaya uygunluğunu denetleyen, bireysel başvuruyu da karara bağlayan yüksek mahkeme.
+
+- **Danıştay:** İdari yargının en yüksek mahkemesi.
+
+- **Yargıtay:** Adli yargının en yüksek temyiz mahkemesi.
+
+- **Sayıştay:** Kamu harcamalarını denetleyen yüksek denetim organı.
+
+# Ekonomi ve Genel Kültür Terimleri
+
+- **Enflasyon:** Fiyatlar genel düzeyinin sürekli artması.
+
+- **Deflasyon:** Fiyatlar genel düzeyinin sürekli düşmesi.
+
+- **Devalüasyon:** Para biriminin yabancı paralar karşısında resmî olarak değer kaybetmesi.
+
+- **Cari açık:** Bir ülkenin mal ve hizmet ile gelir alışverişinde dışarıya net borçlanması.
+
+- **Bütçe açığı:** Devletin harcamalarının gelirlerinden fazla olması.
+
+- **GSYH:** Bir ülkede belli sürede üretilen mal ve hizmetlerin toplam değeri.
+
+- **Faiz:** Paranın kullanım bedeli.
+
+- **Döviz kuru:** Bir para biriminin bir diğerine göre fiyatı.
+
+- **Dış borç:** Yurt dışına olan borçlar.
+
+- **İthalat / İhracat:** Dışarıdan mal alma / dışarıya mal satma.
+
+- **Özelleştirme:** Devlet işletmelerinin özel kesime devri.
+
+- **Devletçilik (etatizm):** Ekonomide devletin üretici ve yatırımcı rol üstlenmesi.
+
+- **KDV / ÖTV:** Mal ve hizmetlerden alınan dolaylı vergiler.
+
+- **Merkez Bankası:** Para politikasını yürüten, fiyat istikrarını gözeten kurum.
+
+- **Asgari ücret:** Yasayla belirlenen en düşük ücret.
+
+## Din, Kültür ve Tarih
+
+- **Halife / Hilafet:** İslam dünyasında Peygamber'in siyasi ve dinî vekili makamı; Osmanlı'da padişahlar halife unvanını da taşıdı, 1924'te kaldırıldı.
+
+- **Tekke / Zaviye:** Tarikat mensuplarının toplandığı yer.
+
+- **Medrese:** Osmanlı'da yüksek öğretim kurumu.
+
+- **Tarikat:** Tasavvuf yolu izleyen dinî topluluk.
+
+- **Gaza / Gazi:** Savaşmak; savaşan veya yaralı dönen kişi (unvan).
+
+- **Diyanet:** Din hizmetlerini yürüten Diyanet İşleri Başkanlığı (1924).
+
+- **Tevhid-i Tedrisat:** Eğitimin birleştirilmesi; 1924 kanunu ile tüm okulların Millî Eğitime bağlanması.
+
+- **Harf Devrimi:** 1928'de Arap alfabesinden Latin alfabesine geçiş.
+
+- **Soyadı Kanunu:** 1934'te soyadı kullanımının zorunlu hale gelmesi.
+
+- **Müzakere / Mutabakat:** Görüşme / uzlaşma.
+
+- **Hicret:** Göç; Hicrî takvim başlangıcı.
+
+- **İlhak:** Bir toprağın başka bir devlete katılması.
+
+- **Ateşkes / Antlaşma:** Çatışmanın durdurulması / devletler arası bağlayıcı anlaşma.
+
+@kaynaklar
+- Mehmet Zeki Pakalın, Osmanlı Tarih Deyimleri ve Terimleri Sözlüğü.
+- TDV İslam Ansiklopedisi — https://islamansiklopedisi.org.tr
+- Türk Dil Kurumu Güncel Türkçe Sözlük — https://www.sozluk.gov.tr
+
+- Türkiye Büyük Millet Meclisi, Anayasa metni — https://www.tbmm.gov.tr
