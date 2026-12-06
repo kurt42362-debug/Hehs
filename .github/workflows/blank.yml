@@ -13,14 +13,30 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: ZIP'i aç
+      - name: ZIP'i aç ve proje klasörünü bul
         run: |
           set -e
           if [ -f TurkiyeAnsiklopedisi.zip ]; then
             unzip -oq TurkiyeAnsiklopedisi.zip
           fi
-          PROJ=$(dirname "$(find . -name settings.gradle.kts -not -path './.git/*' | head -1)")
+
+          # Düzeltme: Kotlin'de yorum içindeki "/*" iç içe yorum açar
+          F=$(find . -name ContentImporter.kt -not -path './.git/*' | head -1)
+          if [ -n "$F" ]; then
+            sed -i 's#assets/books/\*\.txt#assets/books klasöründeki .txt#' "$F"
+          fi
+
+          APPGRADLE=$(find . -path ./.git -prune -o -path '*/app/build.gradle.kts' -print | head -1)
+          if [ -z "$APPGRADLE" ]; then
+            echo "HATA: app/build.gradle.kts bulunamadi. Repo yapisi:"
+            find . -path ./.git -prune -o -type f -print | head -80
+            exit 1
+          fi
+          PROJ=$(dirname "$(dirname "$APPGRADLE")")
           echo "Proje dizini: $PROJ"
+          ls -la "$PROJ"
+          echo "--- settings.gradle.kts ---"
+          cat "$PROJ/settings.gradle.kts"
           echo "PROJ=$PROJ" >> "$GITHUB_ENV"
 
       - name: JDK 17 kur
@@ -39,7 +55,7 @@ jobs:
 
       - name: Release APK derle
         working-directory: ${{ env.PROJ }}
-        run: gradle assembleRelease --no-daemon --stacktrace
+        run: gradle :app:assembleRelease --no-daemon --stacktrace
 
       - name: APK'yı yükle
         uses: actions/upload-artifact@v4
