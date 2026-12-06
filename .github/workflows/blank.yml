@@ -1,79 +1,83 @@
-name: Android APK Build
+name: Issue'daki Zip'i APK Yap
 
 on:
-  push:
-    branches: [ "main", "master" ]
-  workflow_dispatch:
+  issues:
+    types: [opened, edited]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: apk-${{ github.event.issue.number }}
+  cancel-in-progress: true
 
 jobs:
   build:
+    if: ${{ github.event.sender.type != 'Bot' && !github.event.issue.pull_request }}
     runs-on: ubuntu-latest
-
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUM: ${{ github.event.issue.number }}
     steps:
-    - name: Projeyi Kopyala (Checkout)
-      uses: actions/checkout@v4
+      - name: Zip bağlantısını bul
+        id: find
+        run: |
+          TEXT=$(gh issue view "$NUM" --repo "$GITHUB_REPOSITORY" --json body,comments --jq '[.body] + [.comments[].body] | join("\n")')
+          URL=$(printf '%s' "$TEXT" | grep -oE 'https://github\.com/[^ )"<>]+\.zip' | tail -1 || true)
+          if [ -z "$URL" ]; then
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            echo "Zip bulunamadı"
+          else
+            echo "found=true" >> "$GITHUB_OUTPUT"
+            echo "url=$URL" >> "$GITHUB_OUTPUT"
+          fi
 
-    - name: JDK 17 Kurulumu
-      uses: actions/setup-java@v4
-      with:
-        distribution: 'temurin'
-        java-version: '17'
+      - uses: actions/setup-java@v4
+        if: steps.find.outputs.found == 'true'
+        with:
+          distribution: temurin
+          java-version: '17'
 
-    - name: ZIP Aç + Hataları Düzelt + Derle
-      run: |
-        set -e
-        
-        if [ ! -f "TurkiyeAnsiklopedisi.zip" ]; then
-          echo "HATA: TurkiyeAnsiklopedisi.zip bulunamadı!"
-          ls -la
-          exit 1
-        fi
-        
-        echo "ZIP açılıyor..."
-        unzip -q -o TurkiyeAnsiklopedisi.zip
-        
-        # ContentImporter.kt’yi bul ve bilinen hataları düzelt
-        IMPORTER_FILE=$(find . -name "ContentImporter.kt" | head -n 1)
-        if [ -n "$IMPORTER_FILE" ]; then
-          echo "ContentImporter.kt bulundu: $IMPORTER_FILE"
-          echo "Düzeltiliyor..."
-          
-          # 1) Açık kalan /* yorumlarını // yap
-          sed -i 's|/\*|//|g' "$IMPORTER_FILE"
-          
-          # 2) Satır 89 civarındaki kapatılmamış yorumu zorla kapat (güvenli yöntem)
-          # Eğer dosyanın sonuna */ eklemek gerekirse:
-          # echo "*/" >> "$IMPORTER_FILE"
-          
-          # 3) Eksik } için basit bir deneme (daha iyisi dosyayı elle düzeltmek)
-          # sed -i '70s/$/}/' "$IMPORTER_FILE"   # sadece deneme amaçlı, dikkatli kullan
-        else
-          echo "UYARI: ContentImporter.kt bulunamadı"
-        fi
-        
-        # Proje kökünü bul (app klasörünün bir üstü)
-        PROJECT_DIR=$(find . -maxdepth 3 -type d -name "app" | head -n 1 | xargs dirname)
-        if [ -z "$PROJECT_DIR" ] || [ "$PROJECT_DIR" = "." ]; then
-          PROJECT_DIR="."
-        fi
-        
-        echo "Proje dizini: $PROJECT_DIR"
-        cd "$PROJECT_DIR"
-        
-        # gradlew yoksa oluştur / izin ver
-        if [ ! -f "gradlew" ]; then
-          echo "gradlew yok, gradle wrapper oluşturuluyor..."
-          gradle wrapper --gradle-version 8.7 || true
-        fi
-        
-        chmod +x gradlew || true
-        
-        echo "Derleme başlıyor..."
-        ./gradlew assembleDebug --stacktrace --continue || ./gradlew assembleDebug --stacktrace
+      - name: Android SDK lisansları
+        if: steps.find.outputs.found == 'true'
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
 
-    - name: APK’yi Kaydet
-      uses: actions/upload-artifact@v4
-      with:
-        name: turkiye-ansiklopedisi-apk
-        path: "**/app/build/outputs/apk/debug/*.apk"
-        if-no-files-found: warn
+      - uses: gradle/actions/setup-gradle@v4
+        if: steps.find.outputs.found == 'true'
+        with:
+          gradle-version: '8.7'
+
+      - name: Zip'i indir ve derle
+        id: build
+        if: steps.find.outputs.found == 'true'
+        env:
+          URL: ${{ steps.find.outputs.url }}
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/w" && cd "$RUNNER_TEMP/w"
+          curl -fL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -o proje.zip "$URL" \
+            || { echo "Zip indirilemedi. Repo private ise public yapmayı dene." | tee build.log; exit 1; }
+          unzip -q proje.zip -d src || { echo "Zip açılamadı." | tee build.log; exit 1; }
+          SET=$(find src -name 'settings.gradle*' -not -path '*/__MACOSX/*' | head -1)
+          if [ -z "$SET" ]; then echo "settings.gradle bulunamadı (zip içeriği yanlış)." | tee build.log; exit 1; fi
+          cd "$(dirname "$SET")"
+          echo "Proje klasörü: $PWD"
+          if [ -f gradlew ] && [ -f gradle/wrapper/gradle-wrapper.jar ]; then
+            chmod +x gradlew; CMD=./gradlew
+          else
+            CMD=gradle
+          fi
+          $CMD assembleDebug --no-daemon --console=plain --stacktrace 2>&1 | tee "$RUNNER_TEMP/w/build.log"
+          APK=$(find . -path '*outputs/apk/debug/*.apk' | head -1)
+          if [ -z "$APK" ]; then echo "APK üretilmedi." | tee -a "$RUNNER_TEMP/w/build.log"; exit 1; fi
+          cp "$APK" "$RUNNER_TEMP/w/TurkiyeAnsiklopedisi.apk"
+
+      - name: APK'yı yayınla ve bildir
+        if: steps.find.outputs.found == 'true' && steps.build.outcome == 'success'
+        run: |
+          TAG="apk-$NUM-$GITHUB_RUN_NUMBER"
+          gh release create "$TAG" "$RUNNER_TEMP/w/TurkiyeAnsiklo
