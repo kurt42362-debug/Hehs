@@ -1,0 +1,243 @@
+@id: osmanli-kurulus-yukselis
+@category: osmanli
+@title: Osmanlı'nın Kuruluşu ve İlk Yükseliş
+@subtitle: Beylikten devlete (c. 1280–1453)
+@summary: Anadolu'daki küçük bir uç beyliğinin, Bizans'ın zayıflığı ve Anadolu'daki siyasi boşluktan yararlanarak Rumeli'ye geçişini, Ankara bozgunuyla yaşadığı dağılmayı ve İstanbul'un fethiyle imparatorluğa dönüşünü dört bölümde anlatır.
+@color: #7B1E2B
+@updated: 2026-12-05
+@version: 1
+@order: 1
+
+# Osmanlı Beyliği'nin Kuruluşu (yaklaşık 1280–1326)
+
+## 1. Kısa Özet
+Osmanlı Devleti, 13. yüzyılın sonu ile 14. yüzyılın başında, Bizans sınırındaki Söğüt ve Domaniç çevresinde Osman Bey önderliğinde ortaya çıkan küçük bir Türkmen beyliğinden doğdu. Geleneksel anlatım kuruluşu 1299'a bağlar; ancak bu tarih kesin bir belgeye değil, sonraki dönem kronik geleneğine dayanır. Beylik, 1326'da Bursa'nın alınmasıyla ilk büyük şehrine ve başkentine kavuştu.
+
+## 2. Tarihsel Arka Plan
+1071 Malazgirt Zaferi'nden sonra Anadolu'ya Türkmen göçleri hızlandı. Anadolu Selçuklu Devleti 1243 **Kösedağ Savaşı**'nda Moğollara yenilince İlhanlı egemenliğine girdi; merkezî otorite zayıfladı ve sınır bölgelerinde bağımsız hareket eden **beylikler** çoğaldı. Karamanoğulları, Germiyanoğulları, Aydınoğulları, Saruhanoğulları, Karesioğulları ve Candaroğulları bunların başlıcalarıdır.
+Bizans İmparatorluğu ise 1261'de İstanbul'u Latinlerden geri almış, fakat mali ve askerî olarak zayıf kalmıştı. Anadolu sınırını koruyan yerel asker (akritai) ayrıcalıklarını yitirince sınır savunması çözüldü.
+
+## 3. Neden Ortaya Çıktı?
+- Selçuklu ve İlhanlı merkezinin sınır bölgesini denetleyememesi.
+- Bizans'ın Anadolu sınırını koruyacak gücü kalmaması.
+- Moğol baskısı nedeniyle batıya, uç bölgelerine doğru Türkmen göçü.
+- Sınırda ganimet, otlak ve toprak fırsatlarının bulunması.
+Osman Bey'in beyliği, bu uç bölgesinde gelişen onlarca küçük siyasi birimden yalnızca biriydi. Diğer beyliklerin çoğu ondan daha büyük ve köklüydü.
+
+## 4. Nasıl Gelişti?
+Osman Bey'in babası Ertuğrul Gazi hakkındaki bilgiler çok sınırlıdır; hayatı büyük ölçüde sonraki yüzyıllarda yazılan menkıbelere dayanır. Osman Bey çevredeki Bizans kale ve tekfurlarına karşı akınlar düzenledi. Bu akınların bilinen en güvenilir askerî sonucu, 1302 civarında **Koyunhisar (Bafeus) Savaşı**'nda Bizans kuvvetlerinin yenilmesidir. Bu zafer, bölgedeki Rum köylülerinin ve Türkmenlerin Osman'ın çevresine toplanmasını hızlandırdı.
+Osman Bey'in ölümünden önce (1324 civarı) Bursa kuşatma altına alınmıştı. Oğlu **Orhan**, 1326'da Bursa'yı teslim alarak beyliğe ilk büyük şehrini kazandırdı. Bursa, ipek ticaretinin bir merkezi olduğundan ekonomik açıdan da önemliydi.
+
+## 5. Önemli Kişiler ve Kurumlar
+- **Osman Bey (Gazi):** Beyliğin adını verdiği kurucu; 1324 civarında öldüğü kabul edilir.
+- **Ertuğrul Gazi:** Osman'ın babası; yaşamı hakkında az ve geç tarihli bilgi vardır.
+- **Şeyh Edebali:** Osmanlı kronik geleneğinde Osman'ın manevi danışmanı; kızı Malhun Hatun ile Osman'ın evliliği anlatılır. Bu anlatımın tarihî gerçekliği tartışmalıdır.
+- **Orhan Bey:** Bursa'nın fatihi ve beyliğin ikinci hükümdarı.
+- **Gaziler ve ahiler:** Sınır boylarındaki savaşçı ve esnaf-dinî örgütlenmeler.
+
+## 6. Sonuçları
+Beylik, sınır savaşlarıyla genişleyerek merkezî bir yönetime ve şehir ekonomisine kavuştu. Bursa'nın alınması beyliği küçük bir uç kuvveti olmaktan çıkarıp düzenli gelir toplayabilen bir devlete dönüştürmeye başladı.
+
+## 7. Türkiye'ye Etkileri
+Osmanlı Beyliği, Anadolu'daki diğer Türk beyliklerini zamanla kendi bünyesinde birleştirecek çekirdeği oluşturdu. Böylece Anadolu'nun siyasi birliği yüzyıllar boyunca Osmanlı çatısı altında sağlandı. Modern Türkiye'nin coğrafi, kurumsal ve kültürel mirasının önemli bir kısmı bu devlete dayanır.
+
+## 8. Farklı Tarihçilerin Değerlendirmeleri
+Kuruluş, Osmanlı tarihyazımının en çok tartışılan konusudur.
+- **Mehmed Fuad Köprülü**, devletin Türkmen aşiret yapısı ve Türk-İslam kurumlarının devamı üzerine kurulduğunu savundu.
+- **Paul Wittek** "gaza tezi"ni ortaya attı: Osmanlı'nın temel itici gücü, İslam adına gaza (kutsal savaş) ideolojisiydi. **Halil İnalcık** bu görüşü geliştirerek sürdürdü.
+- **Rudi Paul Lindner**, kuruluşun din ideolojisinden çok göçebe-aşiret siyaseti ve çıkar ilişkileriyle açıklanabileceğini savundu.
+- **Cemal Kafadar**, sınır bölgesinin dinî ve etnik açıdan akışkan olduğunu, Müslüman-Hristiyan işbirliklerinin yaygın olduğunu vurguladı.
+- **Heath Lowry**, ilk Osmanlı yapısını ganimet odaklı bir "yağma topluluğu" olarak yorumladı; bu görüş çok eleştirildi.
+Erken dönem için elimizdeki kaynakların çoğu 15. yüzyılda yazıldığından (Âşıkpaşazâde, Neşrî, Oruç Bey) tarihçiler bu metinleri dikkatle eleştirel okur.
+
+## 9. Günümüzdeki Önemi
+Kuruluş anlatıları hem akademik tartışmanın hem de popüler kültürün konusudur. Tarihsel belgeyle sonradan oluşmuş efsaneyi ayırmak, tarih okuryazarlığının iyi bir örneğidir.
+
+## 10. Önemli Tarihler ve Kavramlar
+- 1071: Malazgirt Zaferi.
+- 1243: Kösedağ Savaşı.
+- 1261: Bizans'ın İstanbul'u geri alması.
+- 1299: Geleneksel kuruluş tarihi (tartışmalı).
+- 1302 civarı: Koyunhisar (Bafeus) Savaşı.
+- 1326: Bursa'nın alınması.
+- **Uç (sınır) beyliği, gaza, tekfur, ahi, beylik** kavramları.
+
+@kaynaklar
+- Halil İnalcık, Osmanlı İmparatorluğu: Klasik Çağ (1300–1600).
+- Mehmed Fuad Köprülü, Osmanlı Devleti'nin Kuruluşu.
+- Cemal Kafadar, Between Two Worlds: The Construction of the Ottoman State.
+- Rudi Paul Lindner, Nomads and Ottomans in Medieval Anatolia.
+- Colin Imber, The Ottoman Empire, 1300–1650.
+- TDV İslam Ansiklopedisi, "Osman Gazi" ve "Ertuğrul Gazi" maddeleri — https://islamansiklopedisi.org.tr
+- Türk Tarih Kurumu — https://www.ttk.gov.tr
+
+# Orhan Bey ve Rumeli'ye Geçiş (1326–1362)
+
+## 1. Kısa Özet
+Orhan Bey döneminde beylik, İznik ve İzmit'i aldı, Karesi Beyliği'ni bünyesine kattı ve Çanakkale Boğazı'nı geçerek Rumeli'de ilk kalıcı üsleri kurdu. Bu dönem, Osmanlı'nın Anadolu beyliğinden iki kıtaya yayılan bir devlete dönüşmesinin başlangıcıdır.
+
+## 2. Tarihsel Arka Plan
+Bizans, 1341'den 1347'ye kadar süren iç savaşla (V. İoannes ve VI. İoannes Kantakuzenos arasında) bölünmüştü. Balkanlarda ise Sırp Krallığı Stefan Duşan döneminde zirveye çıkmış, 1355'te Duşan'ın ölümüyle parçalanmaya başlamıştı. Bu siyasi dağınıklık, Osmanlı'nın Balkanlara girişini kolaylaştırdı.
+
+## 3. Neden Ortaya Çıktı?
+- Bizans'ın iç savaşta paralı Türk birliklerine ihtiyaç duyması.
+- Balkan devletlerinin birbirine rakip, dağınık olması.
+- Osmanlı'nın Anadolu'da genişleyecek yer bulamaması; Rumeli, ganimet ve yerleşim için yeni alan sundu.
+- Karesi Beyliği'nin dağılması, Osmanlılara Çanakkale Boğazı kıyılarını ve deniz imkânını verdi.
+
+## 4. Nasıl Gelişti?
+Orhan, 1329'da Pelekanon'da Bizans ordusunu yendi; **İznik** 1331'de, **İzmit** 1337'de alındı. Karesi Beyliği'nde çıkan taht kavgası nedeniyle Orhan 1345-1346 dolaylarında bu beyliği ilhak etti; beylik donanması ve Rumeli'ye geçişi bilen tecrübeli komutanlar Osmanlı hizmetine girdi.
+Orhan, 1346'da Kantakuzenos'un kızı Theodora ile evlendi; Kantakuzenos'a askerî yardım yaptı. 1352-1354 arasında oğlu **Süleyman Paşa**, Çimpe Kalesi'ni ve ardından 1354 depreminden sonra **Gelibolu**'yu ele geçirdi. Gelibolu, Osmanlı'nın Rumeli'deki kalıcı ilk kapısı oldu.
+
+## 5. Önemli Kişiler ve Kurumlar
+- **Orhan Bey:** Beyliği devlet düzenine yaklaştıran hükümdar.
+- **Süleyman Paşa:** Rumeli'ye geçişin komutanı; 1357'de ölmüştür.
+- **Alâeddin Paşa:** Geleneksel anlatımda ilk vezir olarak anılır.
+- **Yaya ve müsellemler:** Ücretini toprakla alan, savaşta hizmet eden ilk düzenli piyade ve atlı birlikleri.
+- **Akçe:** Orhan adına basıldığı kabul edilen ilk Osmanlı gümüş parası.
+- **İznik medresesi:** Bilinen ilk Osmanlı medresesi kabul edilir; müderrisi Dâvûd-i Kayserî'dir.
+
+## 6. Sonuçları
+Rumeli'de kurulan üsler, Balkanlarda sürekli genişleme olanağı doğurdu. Devlet, vezir, kadı, para ve düzenli asker gibi kurumların ilk biçimlerini kazandı. Karesi'nin katılımı ise denizcilik deneyimini artırdı.
+
+## 7. Türkiye'ye Etkileri
+Türkiye'nin bugünkü Trakya topraklarındaki varlığının tarihsel başlangıcı bu geçişe dayanır. Anadolu ile Rumeli'nin tek devlet altında birleşmesi, bölgenin demografisini, ticaretini ve kültürünü derinden etkiledi.
+
+## 8. Farklı Tarihçilerin Değerlendirmeleri
+Rumeli'ye geçiş tarihi (1352 mi, 1354 mü) ve olayın bir fetih mi yoksa Bizans iç savaşının bir yan ürünü mü olduğu tartışmalıdır. İnalcık, geçişi planlı bir gaza hareketinin başarısı olarak görürken, bazı tarihçiler Bizans iç siyasetinin ve fırsatların belirleyici olduğunu savunur. Yaya-müsellem ve ilk akçe konusunda ise erken kaynakların azlığı nedeniyle kesin tarih vermek zordur.
+
+## 9. Günümüzdeki Önemi
+Gelibolu ve Çanakkale Boğazı çevresi, ilerleyen yüzyıllarda da stratejik önemini korudu; 1915 Çanakkale Savaşları'nın arka planındaki jeopolitik, bu coğrafyanın değerini gösterir.
+
+## 10. Önemli Tarihler ve Kavramlar
+- 1326: Bursa'nın alınması.
+- 1331: İznik'in alınması.
+- 1337: İzmit'in alınması.
+- 1345-1346 civarı: Karesi Beyliği'nin ilhakı.
+- 1346: Orhan'ın Theodora ile evliliği.
+- 1352-1354: Çimpe ve Gelibolu'nun alınması.
+- 1362: Orhan Bey'in ölümü (yaklaşık).
+- **Yaya, müsellem, akçe, medrese, ilhak** kavramları.
+
+@kaynaklar
+- Halil İnalcık, Osmanlı İmparatorluğu: Klasik Çağ (1300–1600).
+- Colin Imber, The Ottoman Empire, 1300–1650.
+- Caroline Finkel, Osman's Dream.
+- TDV İslam Ansiklopedisi, "Orhan Gazi" ve "Karesioğulları" maddeleri — https://islamansiklopedisi.org.tr
+- Türk Tarih Kurumu — https://www.ttk.gov.tr
+
+# I. Murad, Yıldırım Bayezid ve Fetret Devri (1362–1413)
+
+## 1. Kısa Özet
+I. Murad döneminde Osmanlılar Edirne'yi alıp Balkanlarda yayıldı; I. Bayezid (Yıldırım) Anadolu'da beylikleri birleştirdi. Ancak 1402 Ankara Savaşı'nda Timur'a yenilmesiyle devlet parçalandı ve 1413'e dek süren Fetret Devri yaşandı.
+
+## 2. Tarihsel Arka Plan
+Balkanlar siyasi olarak parçalıydı: Bizans iyice küçülmüş, Sırp ve Bulgar devletleri bölünmüştü. Anadolu'da ise Karamanoğulları gibi güçlü beylikler Osmanlı'nın yükselişine karşı duruyordu. Orta Asya'da Timur imparatorluğu kuruluyor, doğudan Anadolu'ya yaklaşıyordu.
+
+## 3. Neden Ortaya Çıktı?
+- Balkan devletlerinin birleşik bir savunma kuramaması.
+- Osmanlı'nın savaştan elde ettiği ganimet ve toprak düzeniyle (tımar) güçlü bir ordu beslemesi.
+- Bayezid'in beylikleri ilhak etmesi; bu beylerin Timur'a sığınması.
+- Timur'un doğu Anadolu'ya inip Osmanlı'yı doğrudan karşısına alması.
+
+## 4. Nasıl Gelişti?
+**I. Murad (1362–1389)** döneminde Edirne, 1360'lı yıllarda (kesin tarih tartışmalıdır) alınarak başkent oldu. 1371 Çirmen (Marica) Savaşı'nda Sırp beyleri yenildi, Makedonya'daki beyler Osmanlı'ya bağlandı. Murad, Hamidoğulları'ndan satın alma ve evlilik yoluyla Anadolu'da toprak edindi. Yeniçeri Ocağı'nın kuruluşu genellikle bu döneme ve **pençik** (savaş esirlerinin beşte biri) uygulamasına bağlanır; ancak başlangıcı tartışmalıdır. 1389 **I. Kosova Savaşı**'nda Osmanlı kazandı fakat Murad savaş sırasında hayatını kaybetti.
+**Yıldırım Bayezid (1389–1402)** hızlı seferleriyle tanındı. 1396 **Niğbolu Savaşı**'nda Haçlı ordusunu yendi, İstanbul'u uzun süre kuşattı, Anadolu beyliklerinin çoğunu ilhak etti. Bu beylerin Timur'a sığınması çatışmayı kaçınılmaz kıldı. 28 Temmuz 1402'de **Ankara Savaşı**'nda Bayezid yenilerek esir düştü; 1403'te Akşehir'de öldü.
+Bayezid'in oğulları Süleyman (Edirne), İsa (Bursa), Mehmed (Amasya) ve Musa arasında taht mücadelesi başladı. Bu **Fetret Devri**, 1413'te **Çelebi Mehmed**'in Musa'yı yenip tek hükümdar olmasıyla sona erdi.
+
+## 5. Önemli Kişiler ve Kurumlar
+- **I. Murad:** Hüdâvendigâr unvanlı hükümdar; Kosova'da öldü.
+- **Yıldırım Bayezid:** Hızlı seferleriyle ünlü, Ankara'da yenilen hükümdar.
+- **Timur:** Ankara Savaşı'nın galibi; Orta Asya'dan gelen fatih.
+- **Çandarlı Kara Halil Hayreddin Paşa:** I. Murad döneminde kazaskerlik ve vezirlik yapan, Osmanlı'nın önemli vezir ailelerinden birinin başı olan devlet adamı.
+- **Beylerbeyi, kadı, kazasker, tımar:** Devletleşme sürecinin kurumları.
+- **Yeniçeri Ocağı:** Doğrudan padişaha bağlı kapıkulu piyadesinin çekirdeği.
+
+## 6. Sonuçları
+Balkanlar Osmanlı egemenliğine girdi; ancak Ankara yenilgisi devletin birliğini bozdu, Anadolu beylikleri eski topraklarına döndü. Fetret Devri sonunda hanedan yeniden birleşti ve taht mücadelesi (kardeş kavgası) devlet geleneğinin sürekli bir sorunu olarak kaldı.
+
+## 7. Türkiye'ye Etkileri
+Edirne'nin başkent olması Trakya'yı Osmanlı merkezine çevirdi. Anadolu birliğinin ilk kez Ankara'da bozulması, Anadolu'daki siyasi çeşitliliği ve sonraki ilhakların yönünü belirledi. Bayezid'in yerleştirdiği kurumlar, bu kriz sonrası Mehmed döneminde yeniden inşa edildi.
+
+## 8. Farklı Tarihçilerin Değerlendirmeleri
+Ankara Savaşı'nın nedenleri tartışmalıdır: Bayezid'in Anadolu'daki hızlı ilhakları mı, yoksa Timur'un bölgedeki genel hedefleri mi belirleyiciydi? Bazı tarihçiler yenilgiyi Bayezid'in siyasi ve askerî hatalarına, bazıları ise Anadolu Türkmen askerlerinin Timur'a geçişine bağlar. Fetret Devri'nin "Osmanlı'nın sonu" olarak görülüp görülmemesi de tartışılır; Dimitris Kastritsis gibi araştırmacılar, bu dönemde devletin kurumsal ve kültürel olarak çökmeyip dönüşüm geçirdiğini savunur.
+
+## 9. Günümüzdeki Önemi
+Fetret Devri, tek bir yenilginin bir devleti ne kadar sarsabileceğini ve toparlanma kapasitesini gösteren bir örnektir. Taht kavgası sorunu, sonraki yüzyıllarda "kardeş katli" uygulamasının tartışılmasına zemin hazırlar.
+
+## 10. Önemli Tarihler ve Kavramlar
+- 1360'lar: Edirne'nin alınması (tarih tartışmalı).
+- 1371: Çirmen (Marica) Savaşı.
+- 1389: I. Kosova Savaşı; Murad'ın ölümü.
+- 1396: Niğbolu Savaşı.
+- 28 Temmuz 1402: Ankara Savaşı.
+- 1402–1413: Fetret Devri.
+- **Pençik, tımar, kapıkulu, Fetret, ilhak** kavramları.
+
+@kaynaklar
+- Halil İnalcık, Osmanlı İmparatorluğu: Klasik Çağ (1300–1600).
+- Colin Imber, The Ottoman Empire, 1300–1650.
+- Dimitris Kastritsis, The Sons of Bayezid.
+- Caroline Finkel, Osman's Dream.
+- TDV İslam Ansiklopedisi, "Murad I", "Bayezid I", "Fetret Devri" maddeleri — https://islamansiklopedisi.org.tr
+- Türk Tarih Kurumu — https://www.ttk.gov.tr
+
+# Toparlanma ve İstanbul'un Fethi (1413–1453)
+
+## 1. Kısa Özet
+Çelebi Mehmed ve II. Murad dönemlerinde devlet toparlandı, Balkanlardaki egemenliğini sağlamlaştırdı. II. Mehmed (Fatih), 29 Mayıs 1453'te İstanbul'u fethederek Bizans İmparatorluğu'na son verdi ve Osmanlı'yı bir imparatorluk statüsüne taşıdı.
+
+## 2. Tarihsel Arka Plan
+1413'ten sonra Çelebi Mehmed, parçalanan devleti yeniden birleştirdi. 1416'da Şeyh Bedreddin isyanı ve onun müridleri Börklüce Mustafa ile Torlak Kemal çıkışları bastırıldı. Mehmed'in ölümü (1421) üzerine tahta çıkan **II. Murad**, Bizans'ın desteklediği "Düzmece Mustafa" ve kardeşi Küçük Mustafa isyanlarıyla uğraştı.
+Bu arada Macaristan, Haçlı ruhuyla Balkanlarda Osmanlı'ya karşı direnişi örgütledi. 1444'te II. Murad oğlu Mehmed lehine tahttan çekildi; ancak Haçlı ordusunun ilerlemesi üzerine geri çağrıldı ve 10 Kasım 1444 **Varna Savaşı**'nı kazandı. Murad 1446'da yeniden tahta döndü. 1448 **II. Kosova Savaşı**'nda Macar ordusu yenildi ve Balkanlar'daki Osmanlı üstünlüğü pekişti.
+
+## 3. Neden Ortaya Çıktı?
+- İstanbul, Osmanlı topraklarını Anadolu ve Rumeli olarak ikiye bölüyordu; denetimi stratejik zorunluluktu.
+- Bizans'ın Osmanlı hanedanındaki taht rekabetlerini kışkırtma imkânı.
+- Fatih'in kişisel hırsı ve imparatorluk ideali; ordunun top ve kuşatma teknolojisindeki üstünlüğü.
+- Bizans'ın gücünün tükenmiş olması: 1204'te Latinler tarafından yağmalanan, 1261'de zayıf olarak geri alınan şehir, 15. yüzyılda küçük, nüfusu azalmış bir merkezdi.
+
+## 4. Nasıl Gelişti?
+II. Mehmed 1451'de ikinci kez tahta çıkınca İstanbul için hazırlık yaptı. 1452'de Boğaz'ın Avrupa yakasında **Rumeli Hisarı**'nı kısa sürede inşa ettirdi; böylece Karadeniz'den gelecek yardımı kesti. Macar mühendis **Urban**'ın döktüğü büyük toplar kuşatmada kullanıldı.
+Kuşatma **6 Nisan 1453**'te başladı. Haliç girişi zincirle kapalıydı; Osmanlı gemileri 22 Nisan'da Galata arkasından karadan çekilerek Haliç'e indirildi. Defans yetersiz kalıyordu: şehirde yalnızca birkaç bin savunmacı vardı; savunmanın önemli komutanı Cenovalı **Giustiniani** yaralanınca moral çöktü. **29 Mayıs 1453** sabahı yapılan genel saldırıyla şehir alındı. Bizans İmparatoru **XI. Konstantinos** surlarda savaşırken öldü.
+Fatih, Ayasofya'yı camiye çevirdi, şehre Anadolu ve Rumeli'den halk getirip iskân ettirdi, Rum Ortodoks Patrikhanesi'ni korudu ve **Gennadios Scholarios**'u patrik atadı (1454).
+
+## 5. Önemli Kişiler ve Kurumlar
+- **II. Mehmed (Fatih):** Fetih'in padişahı; sonradan "Kayser-i Rûm" unvanını da kullandı.
+- **Akşemseddin:** Kuşatma sırasında orduya manevi destek veren âlim.
+- **Zağanos Paşa:** Fetih taraftarı vezir; sadrazam Çandarlı Halil Paşa ise kuşatmaya mesafeliydi ve fetihten kısa süre sonra görevden alındı.
+- **XI. Konstantinos Palaiologos:** Son Bizans imparatoru.
+- **Giustiniani Longo:** Cenovalı savunma komutanı.
+- **Urban:** Top dökümcüsü.
+- **Ulubatlı Hasan:** Surlara ilk çıkan Osmanlı askeri olarak anlatılır; menkıbevi unsurları güçlüdür.
+
+## 6. Sonuçları
+Bizans devleti sona erdi; İstanbul yeni başkent oldu. Osmanlı, Doğu Akdeniz'de ve Balkanlar'da bir imparatorluk olarak tanındı. Ticaret yolları üzerindeki denetim güçlendi. Fatih, sonraki yıllarda Mora, Trabzon İmparatorluğu (1461), Bosna ve Karaman üzerine seferlerle devleti büyüttü.
+
+## 7. Türkiye'ye Etkileri
+İstanbul, 1923'e kadar Osmanlı başkenti olarak kaldı ve Türkiye'nin kültürel ve ekonomik merkezi haline geldi. Şehrin kozmopolit yapısı, Müslüman, Hristiyan ve Yahudi cemaatlerin birlikte yaşadığı bir toplum biçimi oluşturdu. Ayasofya ve Fatih Külliyesi gibi eserler, bugünün Türkiye kültür mirasının parçasıdır.
+
+## 8. Farklı Tarihçilerin Değerlendirmeleri
+Fetih'in tarihsel dönüm noktası mı yoksa süreklilik içinde bir halka mı olduğu tartışılır. Geleneksel Avrupa tarihyazımı 1453'ü Ortaçağ'ın sonu sayar; son dönem araştırmalar ise Bizans'ın bu tarihten çok önce zayıfladığını, şehrin fethinin bir sonuç olduğunu vurgular. İnalcık (Fatih Devri), Fetih'i devletin merkezî ve imparatorluk niteliği kazanmasının sembolü olarak görür; Steven Runciman ise olayı Batı-Doğu ilişkileri açısından incelemiştir. Osmanlı ordusunun büyüklüğüne ilişkin kaynaklarda rakamlar büyük farklılık gösterir, kesin sayı bilinmez.
+
+## 9. Günümüzdeki Önemi
+Fetih, Türkiye'de ulusal bellekte güçlü bir yere sahiptir ve her yıl anılır. Ayasofya'nın statüsü gibi konular, tarihsel mirasın günümüz siyasetindeki ve kültürel tartışmalarındaki rolünü gösterir. Tarihsel olayların kutlanması ile akademik analizi aynı şey değildir; her ikisini ayırt etmek önemlidir.
+
+## 10. Önemli Tarihler ve Kavramlar
+- 1413: Çelebi Mehmed'in tek hükümdar olması.
+- 1416: Şeyh Bedreddin isyanı.
+- 1421: II. Murad'ın tahta çıkışı.
+- 1444: Varna Savaşı.
+- 1448: II. Kosova Savaşı.
+- 1452: Rumeli Hisarı'nın inşası.
+- 6 Nisan – 29 Mayıs 1453: İstanbul kuşatması ve fethi.
+- 1454: Gennadios'un patrik atanması.
+- **Fetih, sürgün/iskân, Kayser-i Rûm, patrikhane, kuşatma topu** kavramları.
+
+@kaynaklar
+- Halil İnalcık, Fatih Devri Üzerinde Tetkikler ve Vesikalar.
+- Halil İnalcık, Osmanlı İmparatorluğu: Klasik Çağ (1300–1600).
+- Steven Runciman, The Fall of Constantinople 1453.
+- Colin Imber, The Ottoman Empire, 1300–1650.
+- TDV İslam Ansiklopedisi, "Mehmed II", "İstanbul'un Fethi" maddeleri — https://islamansiklopedisi.org.tr
+- Türk Tarih Kurumu — https://www.ttk.gov.tr

@@ -1,0 +1,91 @@
+@id: cografya-turkiye
+@category: cografya
+@title: Türkiye'nin Coğrafyası
+@subtitle: Konum, yer şekilleri, iklim, bölgeler
+@summary: Türkiye'nin konumunu, dağlarını, nehirlerini, göllerini, iklimini ve yedi coğrafi bölgesini; deprem kuşağı ve insan-coğrafya ilişkisiyle birlikte anlatır.
+@color: #2E6B3A
+@updated: 2026-12-05
+@version: 1
+@order: 1
+
+# Konum, Sınırlar ve Genel Özellikler
+
+## Kısa Özet
+Türkiye, Asya ile Avrupa'yı birbirine bağlayan bir köprü konumundadır. Topraklarının yaklaşık yüzde 97'si Anadolu'da (Asya), yaklaşık yüzde 3'ü Trakya'dadır (Avrupa). Yüzölçümü yaklaşık 783 bin km²'dir. Başkenti 13 Ekim 1923'ten beri **Ankara**'dır; 81 ilden oluşur.
+
+## Komşular ve Denizler
+- **Kara komşuları (8):** Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran, Irak, Suriye.
+- **Denizler:** Kuzeyde Karadeniz, batıda Ege, güneyde Akdeniz; iç denizi Marmara. Kıyı uzunluğu adalarla birlikte yaklaşık 8.300 km'dir.
+- **Boğazlar:** İstanbul ve Çanakkale Boğazları, Karadeniz'i Akdeniz'e bağlar. Geçiş rejimi **1936 Montrö Boğazlar Sözleşmesi** ile düzenlenir.
+
+## Konumun Önemi
+Türkiye; Balkanlar, Kafkasya, Orta Doğu ve Doğu Akdeniz'in kesiştiği noktadadır. Bu nedenle tarih boyunca ticaret ve göç yollarının, günümüzde ise enerji nakil hatlarının geçiş bölgesi olmuştur. Nüfus yaklaşık 85 milyondur (TÜİK verisi; her yıl değişir, güncel rakam için TÜİK'e bakın).
+
+## Önemli Kavramlar
+- **Anadolu (Küçük Asya), Trakya, Boğaz, Montrö, yarımada, enlem-boylam, saat dilimi (UTC+3)**.
+
+@kaynaklar
+- TÜİK, Adrese Dayalı Nüfus Kayıt Sistemi sonuçları — https://www.tuik.gov.tr
+- Harita Genel Müdürlüğü yayınları.
+- Montrö Boğazlar Sözleşmesi (1936), Resmî Gazete kayıtları — https://www.resmigazete.gov.tr
+
+# Yer Şekilleri, Dağlar, Nehirler ve Göller
+
+## Genel Görünüm
+Türkiye ortalama yükseltisi yüksek bir ülkedir (yaklaşık 1.100 m). Dağlar kıyıya paralel uzanır; bu yüzden iç kesimlere ulaşan nemli rüzgârlar azalır.
+
+## Dağlar
+- **Kuzey Anadolu Dağları** (Karadeniz boyunca): Küre, Köroğlu, Yıldız, Rize-Kaçkar sıraları.
+- **Toros Dağları** (Akdeniz boyunca): Batı, Orta ve Güneydoğu Torosları.
+- **Doğu Anadolu'nun volkanik dağları:** **Ağrı Dağı** (5.137 m, Türkiye'nin en yükseği), Süphan, Nemrut, Erciyes (İç Anadolu, 3.917 m).
+
+## Nehirler
+- **Kızılırmak** (yaklaşık 1.355 km): Sınırlar içinde akan en uzun nehir.
+- **Fırat ve Dicle:** Türkiye'de doğup Irak ve Suriye'ye akar; Güneydoğu Anadolu Projesi (GAP) bu havzada yer alır.
+- **Sakarya, Yeşilırmak, Gediz, Büyük Menderes, Seyhan, Ceyhan** diğer önemli akarsulardır.
+
+## Göller
+- **Van Gölü:** En büyük göl; suyu sodalıdır.
+- **Tuz Gölü:** İç Anadolu'da, ülkenin tuz ihtiyacının büyük kısmı buradan karşılanır.
+- **Beyşehir, Eğirdir, İznik, Sapanca** tatlı su gölleridir.
+
+## Deprem Kuşağı
+Anadolu levhası, **Kuzey Anadolu Fayı** ve **Doğu Anadolu Fayı** gibi aktif hatlarla çevrilidir. 17 Ağustos 1999 Marmara (İzmit) ve 6 Şubat 2023 Kahramanmaraş merkezli depremler bu riskin acı örnekleridir. Yapı denetimi ve afet hazırlığı bu nedenle ulusal bir öncelik olarak tartışılır.
+
+## Önemli Kavramlar
+- **Fay hattı, volkanik dağ, havza, tektonik göl, kapalı havza, plato, delta**.
+
+@kaynaklar
+- Coğrafya Araştırmaları Kurumları ve Üniversite Coğrafya Bölümleri yayınları.
+- AFAD (Afet ve Acil Durum Yönetimi Başkanlığı) — https://www.afad.gov.tr
+- Devlet Su İşleri (DSİ) — https://www.dsi.gov.tr
+- TÜBİTAK Yer Bilimleri Ansiklopedisi maddeleri — https://ansiklopedi.tubitak.gov.tr
+
+# İklim ve Yedi Coğrafi Bölge
+
+## İklim Tipleri
+- **Akdeniz iklimi:** Yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır (Ege ve Akdeniz kıyıları).
+- **Karadeniz iklimi:** Her mevsim yağışlıdır; bol yağış nedeniyle çay, fındık yetişir.
+- **Karasal iklim:** İç Anadolu ve Doğu Anadolu'da yazlar sıcak, kışlar sert geçer; Doğu Anadolu'da kar uzun süre kalır.
+- **Geçiş iklimi:** Marmara'da, Akdeniz ve Karadeniz özelliklerinin karışımı görülür.
+
+## Yedi Bölge
+Coğrafi bölgeler 1941'de toplanan **Birinci Coğrafya Kongresi**'nde belirlenmiştir.
+- **Marmara:** En yoğun nüfuslu ve sanayileşmiş bölge; İstanbul, Bursa, Kocaeli.
+- **Ege:** Zeytin, incir, pamuk, üzüm; İzmir, Aydın, Manisa.
+- **Akdeniz:** Turunçgiller, seracılık, turizm; Antalya, Adana, Mersin.
+- **Karadeniz:** Çay, fındık, mısır; yağışlı, dağlık, ormanlık.
+- **İç Anadolu:** Tahıl üretimi, bozkır; Ankara, Konya, Kayseri.
+- **Doğu Anadolu:** En yüksek ve en soğuk bölge; hayvancılık; Erzurum, Van.
+- **Güneydoğu Anadolu:** Pamuk, antep fıstığı, GAP sulaması; Gaziantep, Şanlıurfa, Diyarbakır.
+
+## Doğal ve Kültürel Miras
+Göbeklitepe (yaklaşık 12 bin yıllık), Kapadokya, Efes, Pamukkale, Ani Harabeleri gibi alanlar UNESCO Dünya Mirası Listesi'nde yer alır.
+
+## Önemli Kavramlar
+- **Karasallık, yağış rejimi, mikroklima, bozkır, maki, tarım havzası**.
+
+@kaynaklar
+- Meteoroloji Genel Müdürlüğü (MGM) iklim verileri — https://www.mgm.gov.tr
+- UNESCO Dünya Mirası Merkezi, Türkiye listesi — https://whc.unesco.org
+- Birinci Coğrafya Kongresi Tutanakları (1941).

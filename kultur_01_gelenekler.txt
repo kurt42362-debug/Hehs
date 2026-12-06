@@ -1,0 +1,111 @@
+@id: turk-gelenekleri-toplum
+@category: turk_kulturu
+@title: Türk Gelenekleri ve Toplum Hayatı
+@subtitle: Bayramlar, yaşam döngüsü, mutfak ve değerler
+@summary: Türkiye'de bayramları, doğumdan ölüme yaşam döngüsü adetlerini, çay-kahve kültürünü ve toplumda sık anılan değerleri, genellemelerin sınırlarını belirterek anlatır.
+@color: #A3501F
+@updated: 2026-12-05
+@version: 1
+@order: 1
+
+# Bayramlar ve Özel Günler
+
+## Dinî Bayramlar
+- **Ramazan Bayramı:** Ramazan orucunun bitiminde üç gün kutlanır. Bayram namazı, büyüklerin elinin öpülmesi, akraba ve komşu ziyareti, **bayram şekeri** ve çocuklara harçlık verilmesi yaygın adetlerdir.
+- **Kurban Bayramı:** Dört gün sürer; kurban kesimi, etin yakınlara ve yoksullara dağıtılması geleneğin parçasıdır.
+Her iki bayramın tarihi Hicrî takvime göre belirlendiği için Miladî takvimde her yıl yaklaşık 10-11 gün öne kayar.
+
+## Millî Bayramlar
+- **23 Nisan:** Ulusal Egemenlik ve Çocuk Bayramı (TBMM'nin 1920'de açılışı).
+- **19 Mayıs:** Atatürk'ü Anma, Gençlik ve Spor Bayramı.
+- **15 Temmuz:** Demokrasi ve Millî Birlik Günü (2016 darbe girişimi).
+- **30 Ağustos:** Zafer Bayramı (1922 Büyük Taarruz'un zaferi).
+- **29 Ekim:** Cumhuriyet Bayramı.
+- **1 Mayıs:** Emek ve Dayanışma Günü (resmî tatil).
+
+## Mevsimlik Gelenekler
+- **Hıdırellez (5-6 Mayıs):** Baharın gelişi ve bereket kutlaması; dilek dileme, ateşten atlama.
+- **Nevruz (21 Mart):** Baharın ilk günü; Orta Asya ve Anadolu'da kutlanır.
+- **Mevlevi Sema Töreni ve Karagöz** gibi unsurlar UNESCO listelerinde yer alır (Sema 2008, Karagöz 2009).
+
+## Önemli Kavramlar
+- **Hicrî takvim, bayram harçlığı, bayramlaşma, Hıdırellez, Nevruz**.
+
+@kaynaklar
+- Diyanet İşleri Başkanlığı, Dinî Gün ve Geceler — https://www.diyanet.gov.tr
+- T.C. Kültür ve Turizm Bakanlığı, Somut Kültürel Miras — https://www.ktb.gov.tr
+- UNESCO Somut Olmayan Kültürel Miras Listesi — https://ich.unesco.org
+- Resmî ve Dinî Bayramlar Hakkında Kanun, Resmî Gazete — https://www.resmigazete.gov.tr
+
+# Yaşam Döngüsü Gelenekleri
+
+## Doğum ve Çocukluk
+Yeni doğan bebeğe ad verme, **kırkı çıkarma** (kırkıncı gün), **beşik** ve **diş hediği** gibi adetler yöreden yöreye değişir. **Sünnet** ve sünnet düğünü Türkiye'de yaygın bir gelenektir.
+
+## Evlilik
+- **Görücü usulü / tanışarak evlilik:** Geçmişte yaygın olan görücü usulü, şehirleşmeyle azalmış, tanışarak evlilik artmıştır.
+- **Söz, nişan, kına gecesi, düğün:** Kına gecesi gelinin ailesinden ayrılışını simgeler; bölgeye göre çeşitli türküler ve oyunlar eşlik eder.
+- **Çeyiz:** Gelinin yeni evine getirdiği eşyalar; kentlerde önemi azalırken kırsalda sürmektedir.
+
+## Askerlik
+Erkekler için zorunlu askerlik, toplumsal bir geçiş töreni sayılır. **Asker uğurlama** ve **teskere** geleneği halen yaşar. Bedelli askerlik gibi düzenlemeler zaman zaman yasayla değişir.
+
+## Ölüm ve Taziye
+Cenaze namazı ve defin kısa sürede yapılır. Yakınlara **taziye** ziyaretine gidilir, üç gün veya kırk gün sonrasında lokma ve helva dağıtılması yaygındır.
+
+## Önemli Kavramlar
+- **Kırk, kına, çeyiz, teskere, taziye, helva**.
+
+@kaynaklar
+- Türk Halk Kültürü Araştırmaları — T.C. Kültür ve Turizm Bakanlığı yayınları.
+- Pertev Naili Boratav, 100 Soruda Türk Halk Edebiyatı.
+- Türk Dil Kurumu Sözlükleri — https://www.sozluk.gov.tr
+
+# Mutfak, Çay ve Kahve Kültürü
+
+## Çay
+Türkiye dünyada kişi başı çay tüketiminin en yüksek olduğu ülkelerdendir. Çay genellikle ince belli bardakta, demlikte demlenerek servis edilir; misafire çay ikramı gündelik hayatın ayrılmaz parçasıdır. Çay üretimi Rize ve Doğu Karadeniz'de yapılır.
+
+## Türk Kahvesi
+Cezvede pişirilen, telvesiyle sunulan Türk kahvesi, **2013'te UNESCO Somut Olmayan Kültürel Miras Listesi**'ne alınmıştır. Geleneksel olarak lokum veya su eşliğinde servis edilir; kahve falı da sosyal bir adet olmuştur. Eski bir söz kahveyi "kırk yıl hatırı olan" bir ikram olarak niteler.
+
+## Yöresel Mutfak
+- **Kahvaltı kültürü:** Peynir, zeytin, yumurta, bal, kaymak ve çay.
+- **Çorbalar, kebaplar, mantı, pide, dolma-sarma, zeytinyağlılar, baklava.**
+- **Ramazan sofrası:** İftar, sahur, pide ve güllaç.
+Mutfak, Osmanlı saray mutfağı ile Anadolu'nun yöresel zenginliğinin birleşimidir.
+
+## Önemli Kavramlar
+- **İkram, iftar, sahur, cezve, telve, yöresel ürün, coğrafi işaret**.
+
+@kaynaklar
+- UNESCO, Turkish coffee culture and tradition (2013) — https://ich.unesco.org
+- Türk Patent ve Marka Kurumu, Coğrafi İşaretler — https://www.turkpatent.gov.tr
+- Marianna Yerasimos, 500 Yıllık Osmanlı Mutfağı.
+
+# Toplumda Sık Anılan Değerler ve Davranış Kalıpları
+
+## Önemli Uyarı
+Bir toplumun "huyları" hakkında yapılan her genelleme, bireyler, kuşaklar, bölgeler ve sosyal sınıflar arasındaki farkları gizler. Aşağıdakiler, sosyal bilim araştırmalarında ve günlük hayat gözlemlerinde sık anılan eğilimlerdir; her Türkiyelinin böyle olduğu anlamına gelmez.
+
+## Sık Anılan Eğilimler
+- **Misafirperverlik:** Misafire ikram, evin en iyisini sunma anlayışı güçlüdür; "misafir Tanrı'nın hediyesi" gibi atasözleri bunu yansıtır.
+- **Akrabalık ve aile bağları:** Geniş aile, bayram ziyaretleri ve yardımlaşma önemlidir; kentlerde çekirdek aile ağırlık kazanmıştır.
+- **Büyüğe saygı:** Büyüklerin elinin öpülmesi ve "siz" hitabı geleneksel nezaket biçimleridir.
+- **Komşuluk ve dayanışma:** Afet ve zor zamanlarda yardımlaşma güçlü görülür; 1999 ve 2023 depremlerinde bu örnekler çok sayıdadır.
+- **Hatır ve ilişki odaklılık:** Resmî kurallar kadar kişisel ilişkilerin de önemsenmesi eleştirel çalışmalarda tartışılır.
+- **Mizah:** Fıkra, Nasreddin Hoca ve Karagöz geleneği, toplumsal eleştirinin mizahla yapılmasına örnektir.
+
+## Sosyologların Yorumları
+**Şerif Mardin**, Osmanlı'dan Cumhuriyet'e uzanan "merkez-çevre" gerilimiyle toplumu açıklamaya çalışmıştır: devlet merkezi ile taşra toplumu arasındaki ilişki değer ve siyaset tercihlerini belirler. Başka araştırmacılar kentleşme, eğitim ve gelir düzeyinin değerleri çok daha belirleyici olduğunu vurgular. Bu yüzden Türkiye'yi tek ve değişmez bir "karakter" ile tanımlamak bilimsel olarak sağlıklı değildir.
+
+## Atasözlerinden İpuçları
+Atasözleri toplumun değer sözlüğü gibidir: "Damlaya damlaya göl olur" (birikimin önemi), "Komşu komşunun külüne muhtaçtır" (karşılıklı bağlılık), "Ayağını yorganına göre uzat" (ölçülülük). Her atasözü bağlamından bağımsız bir davranış kuralı değildir.
+
+## Önemli Kavramlar
+- **Genelleme, kalıp yargı, merkez-çevre, geniş aile, hatır, atasözü**.
+
+@kaynaklar
+- Şerif Mardin, Türk Modernleşmesi.
+- Türk Dil Kurumu, Atasözleri ve Deyimler Sözlüğü — https://www.sozluk.gov.tr
+- TÜİK, Aile Yapısı Araştırması — https://www.tuik.gov.tr

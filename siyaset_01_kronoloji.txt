@@ -1,0 +1,109 @@
+@id: siyasi-gelismeler-kronoloji
+@category: siyaset
+@title: Türkiye'de Siyasi Gelişmeler: Kısa Kronoloji
+@subtitle: 1876'dan 2024'e dönüm noktaları
+@summary: Meşrutiyetlerden çok partili hayata, darbelerden anayasa değişikliklerine Türkiye'nin siyasi tarihindeki başlıca dönüm noktalarını tarafsız bir dille ve tarih sırasıyla özetler.
+@color: #2F5D50
+@updated: 2026-12-05
+@version: 1
+@order: 1
+
+# Meşrutiyetten Cumhuriyet'e (1876–1923)
+
+## Kısa Özet
+Bu dönemde Osmanlı Devleti mutlak monarşiden anayasal yönetime geçmeye çalıştı, savaşlar ve işgallerle sarsıldı, 1920'de Ankara'da TBMM açıldı ve 1923'te Cumhuriyet ilan edildi.
+
+## Kronoloji
+- **1876:** Kanun-i Esasi (ilk anayasa) ilan edildi, I. Meşrutiyet başladı. 1878'de Meclis, II. Abdülhamid tarafından kapatıldı, anayasa fiilen askıya alındı.
+- **1908:** II. Meşrutiyet ilan edildi; İttihat ve Terakki Cemiyeti siyasete damga vurdu.
+- **1909:** 31 Mart Vakası; II. Abdülhamid tahttan indirildi.
+- **1913:** Babıali Baskını; İttihat ve Terakki'nin yönetimi tamamen eline alması.
+- **1914–1918:** Osmanlı Devleti I. Dünya Savaşı'na girdi ve yenildi; Mondros Ateşkesi (30 Ekim 1918).
+- **1920 (23 Nisan):** TBMM Ankara'da açıldı.
+- **1921:** Teşkilat-ı Esasiye Kanunu (Anayasa) kabul edildi.
+- **1922 (1 Kasım):** Saltanat kaldırıldı.
+- **1923 (29 Ekim):** Cumhuriyet ilan edildi, Mustafa Kemal ilk cumhurbaşkanı seçildi.
+
+## Farklı Değerlendirmeler
+İttihat ve Terakki dönemi kimi tarihçilerce modernleşmenin öncüsü, kimilerince otoriter bir yönetim olarak değerlendirilir. Bu iki bakış, akademik literatürde birlikte yer alır.
+
+@kaynaklar
+- Erik J. Zürcher, Modernleşen Türkiye'nin Tarihi.
+- Feroz Ahmad, İttihat ve Terakki.
+- TBMM Kütüphanesi, Türk Anayasa Metinleri — https://www.tbmm.gov.tr
+
+# Tek Parti ve Çok Partili Hayata Geçiş (1923–1960)
+
+## Kronoloji
+- **1924:** Halifelik kaldırıldı (3 Mart); yeni anayasa; Diyanet kuruldu.
+- **1925:** Şeyh Said isyanı; Takrir-i Sükûn Kanunu; Şapka Kanunu.
+- **1928:** Harf Devrimi; anayasadaki "devletin dini İslam'dır" ibaresi kaldırıldı.
+- **1934:** Kadınlara milletvekili seçme ve seçilme hakkı verildi (5 Aralık); Soyadı Kanunu.
+- **1937:** Laiklik ilkesi anayasaya girdi.
+- **1938:** Atatürk'ün vefatı (10 Kasım); İsmet İnönü cumhurbaşkanı seçildi.
+- **1939–1945:** II. Dünya Savaşı'nda aktif tarafsızlık politikası.
+- **1946:** İlk çok partili genel seçim.
+- **1950 (14 Mayıs):** Demokrat Parti iktidara geldi; Adnan Menderes başbakan oldu; Celal Bayar cumhurbaşkanı.
+- **1952:** Türkiye NATO'ya katıldı.
+
+## Farklı Değerlendirmeler
+Tek parti dönemi, bir yanda hızlı kurumsal reformlar ve modernleşme olarak, diğer yanda çoğulculuğun sınırlı olduğu bir dönem olarak değerlendirilir. DP dönemi ise ekonomik canlanma ve çok partili hayatın yerleşmesi ile basın ve muhalefet üzerindeki baskı eleştirilerini birlikte barındırır.
+
+@kaynaklar
+- Erik J. Zürcher, Modernleşen Türkiye'nin Tarihi.
+- Feroz Ahmad, Modern Türkiye'nin Oluşumu.
+- Resmî Gazete arşivi — https://www.resmigazete.gov.tr
+
+# Darbeler ve Anayasalar (1960–2002)
+
+## Kronoloji
+- **1960 (27 Mayıs):** Askerî darbe; DP hükûmeti devrildi, Menderes ve iki bakan 1961'de idam edildi.
+- **1961:** Yeni anayasa halk oylamasıyla kabul edildi; Anayasa Mahkemesi ve Senato kuruldu.
+- **1971 (12 Mart):** Askerî muhtıra; hükümet istifa etti.
+- **1974:** Kıbrıs Barış Harekâtı (20 Temmuz).
+- **1980 (12 Eylül):** Askerî darbe; siyasi partiler kapatıldı.
+- **1982:** Yeni anayasa halk oylamasıyla kabul edildi (7 Kasım).
+- **1983:** Çok partili seçime dönüş; Turgut Özal iktidarı.
+- **1984:** PKK'nın silahlı eylemlerine başlaması (15 Ağustos).
+- **1987:** AET'ye tam üyelik başvurusu.
+- **1993:** Tansu Çiller, ilk kadın başbakan oldu; Süleyman Demirel cumhurbaşkanı seçildi.
+- **1996:** Refah Partisi-Doğru Yol Partisi koalisyonu (Refahyol).
+- **1997 (28 Şubat):** MGK kararları; hükümetin istifası.
+- **1999:** Ağustos'ta Marmara Depremi; Aralık'ta AB Helsinki Zirvesi'nde aday ülke ilanı.
+- **2001:** Şubat ayında büyük ekonomik kriz.
+
+## Farklı Değerlendirmeler
+Darbe ve muhtıralar, hukuk, siyaset bilimi ve tarih literatüründe demokrasiye müdahale olarak ele alınır; sonuçları (anayasa yapıları, siyasi yasaklar, ekonomi politikaları) hâlâ tartışılır. Bu dönem için mahkeme kararları, TBMM araştırma komisyonu raporları ve akademik kaynaklar birlikte okunmalıdır.
+
+@kaynaklar
+- TBMM, Darbe ve Muhtıraları Araştırma Komisyonu Raporu (2012) — https://www.tbmm.gov.tr
+- Erik J. Zürcher, Modernleşen Türkiye'nin Tarihi.
+- Anayasa Mahkemesi — https://www.anayasa.gov.tr
+
+# 2002'den Günümüze: Seçimler ve Sistem Değişikliği
+
+## Kronoloji
+- **2002 (3 Kasım):** AK Parti tek başına iktidara geldi; Recep Tayyip Erdoğan 2003'te başbakan oldu.
+- **2005:** AB ile katılım müzakereleri başladı.
+- **2007:** 27 Nisan e-muhtırası; cumhurbaşkanının halk tarafından seçilmesine ilişkin anayasa değişikliği referandumda kabul edildi; Abdullah Gül cumhurbaşkanı oldu.
+- **2010 (12 Eylül):** Anayasa değişikliği paketi referandumu (yargı ve diğer düzenlemeler).
+- **2013:** Gezi Parkı protestoları.
+- **2014 (10 Ağustos):** Halkın doğrudan seçtiği ilk cumhurbaşkanı olarak Erdoğan seçildi.
+- **2016 (15 Temmuz):** Darbe girişimi; sonrasında olağanüstü hâl uygulandı.
+- **2017 (16 Nisan):** Cumhurbaşkanlığı hükümet sistemini getiren anayasa değişikliği referandumu kabul edildi.
+- **2018 (24 Haziran):** Cumhurbaşkanlığı ve milletvekili genel seçimi; yeni sisteme geçildi.
+- **2022:** Seçim kanunu değişikliği; seçim barajı yüzde 10'dan yüzde 7'ye indirildi.
+- **2023:** Şubat'ta Kahramanmaraş merkezli depremler; 14 ve 28 Mayıs'ta genel seçimler, Erdoğan yeniden cumhurbaşkanı seçildi.
+- **2024 (31 Mart):** Yerel seçimler.
+
+## Güncel Gelişmeler Hakkında Not
+2025 ve sonrasında; çözüm süreci veya "Terörsüz Türkiye" olarak anılan siyasi-hukuki girişimler, ana muhalefet partisindeki gelişmeler, seçim takvimi ve anayasa tartışmaları gibi konular hızla değişmektedir. Bu konularda taraflı haber anlatılarından kaçınıp TBMM tutanakları, Resmî Gazete, Yüksek Seçim Kurulu ve çeşitli yayın organlarından karşılaştırmalı bilgi edinmek gerekir. Bu paket, 2026-12-05 tarihinde derlenmiştir; sonrasındaki gelişmeler için güncelleme paketi eklenmelidir.
+
+## Farklı Değerlendirmeler
+Hükümet sistemi değişikliği, destekleyenlerce karar alma süreçlerini hızlandıran ve istikrar sağlayan bir model olarak, eleştirenlerce ise kuvvetler ayrılığını ve denge-denetim mekanizmalarını zayıflattığı gerekçesiyle değerlendirilmektedir. Her iki yaklaşım da akademik ve siyasi tartışmada yer alır.
+
+@kaynaklar
+- Yüksek Seçim Kurulu, seçim sonuçları — https://www.ysk.gov.tr
+- TBMM — https://www.tbmm.gov.tr
+- Resmî Gazete — https://www.resmigazete.gov.tr
+- Anayasa Mahkemesi — https://www.anayasa.gov.tr

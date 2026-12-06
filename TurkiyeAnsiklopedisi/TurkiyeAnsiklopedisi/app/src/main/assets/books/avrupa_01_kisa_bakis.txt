@@ -1,0 +1,82 @@
+@id: avrupa-kisa-bakis
+@category: avrupa
+@title: Avrupa'ya Kısa Bakış
+@subtitle: Coğrafya, tarih ve Avrupa Birliği
+@summary: Avrupa kıtasının coğrafyasını, tarihinin dönüm noktalarını ve Avrupa Birliği ile Türkiye ilişkilerinin kısa seyrini özetler.
+@color: #244B8F
+@updated: 2026-12-05
+@version: 1
+@order: 1
+
+# Avrupa'nın Coğrafyası
+
+## Kısa Özet
+Avrupa, Asya ile aynı kara kütlesi (Avrasya) üzerinde yer alan, genellikle Ural Dağları, Hazar Denizi, Kafkaslar ve Türk Boğazları ile Asya'dan ayrılan kıtadır. Kıta sınırlarının bir kısmı doğal değil, geleneksel kabullere dayanır.
+
+## Temel Özellikler
+- **Denizler:** Kuzey Denizi, Baltık, Akdeniz, Karadeniz, Atlas Okyanusu kıyıları.
+- **Dağlar:** Alpler, Pireneler, Karpatlar, Kafkaslar, Urallar.
+- **Nehirler:** Volga (en uzun), Tuna (en çok ülkeden geçen), Ren, Elbe, Seine.
+- **İklim:** Batıda ılıman okyanusal, güneyde Akdeniz, doğuda karasal, kuzeyde soğuk iklim.
+- **Bölgeler:** Batı, Kuzey, Güney, Orta ve Doğu Avrupa; Balkanlar.
+
+## Türkiye ile İlişkisi
+Türkiye'nin Trakya bölgesi Avrupa kıtasındadır. İstanbul, iki kıtaya yayılan dünyadaki az sayıdaki büyük şehirden biridir.
+
+## Önemli Kavramlar
+- **Avrasya, Balkanlar, Skandinavya, Şengen alanı, kıta sınırı**.
+
+@kaynaklar
+- Avrupa Birliği resmî sitesi — https://european-union.europa.eu
+- National Geographic / üniversite coğrafya ders kitapları.
+
+# Avrupa Tarihinin Dönüm Noktaları
+
+## Kısa Kronoloji
+- **MÖ 8.–MS 5. yy:** Yunan ve Roma uygarlıkları; 476'da Batı Roma'nın çöküşü.
+- **Orta Çağ:** Feodalite, Kilise'nin otoritesi, Haçlı Seferleri (1096–1291).
+- **1453:** İstanbul'un fethi; Rönesans ve Coğrafi Keşifler (15–16. yy).
+- **1517:** Reform hareketi; din savaşları, 1648 Vestfalya Barışı ile modern devletler sistemi.
+- **1789:** Fransız Devrimi; milliyetçilik ve cumhuriyetçilik fikirleri yayıldı.
+- **18.–19. yy:** Sanayi Devrimi; şehirleşme ve işçi hareketleri.
+- **1914–1918 ve 1939–1945:** İki Dünya Savaşı; kıtanın yeniden şekillenmesi.
+- **1945–1991:** Soğuk Savaş; Batı ve Doğu blokları.
+- **1989–1991:** Berlin Duvarı'nın yıkılışı, Sovyetler Birliği'nin dağılması.
+
+## Osmanlı ile Etkileşim
+Osmanlı Devleti yüzyıllarca Balkanlar'da ve Orta Avrupa'nın kapılarında Avrupa siyasetinin aktörüydü (1529 ve 1683 Viyana kuşatmaları). 19. yüzyılda "Şark Meselesi" olarak adlandırılan büyük güç rekabetinin merkezi oldu.
+
+## Önemli Kavramlar
+- **Rönesans, Reform, Aydınlanma, Vestfalya sistemi, Şark Meselesi, Soğuk Savaş**.
+
+@kaynaklar
+- Norman Davies, Europe: A History.
+- Halil İnalcık, Osmanlı İmparatorluğu: Klasik Çağ.
+- Tony Judt, Postwar.
+
+# Avrupa Birliği ve Türkiye
+
+## Avrupa Birliği Nedir?
+AB, 27 üye devletin ekonomik ve siyasi bütünleşmesidir (2020'de Birleşik Krallık ayrıldı; üye sayısı değişebilir, güncel bilgiyi AB sitesinden kontrol edin). Kökeni, 1951 Avrupa Kömür ve Çelik Topluluğu ve 1957 Roma Antlaşması'na dayanır; 1993 Maastricht Antlaşması ile "Avrupa Birliği" adını almıştır. Ortak para birimi **avro** 2002'de dolaşıma girdi.
+
+## Türkiye'nin Avrupa'yla Kurumsal Bağları
+- **1949–1950:** Avrupa Konseyi'ne üyelik.
+- **1952:** NATO'ya katılım.
+- **1963:** AET ile Ankara Ortaklık Anlaşması.
+- **1987:** Tam üyelik başvurusu.
+- **1995–1996:** Gümrük Birliği.
+- **1999:** Helsinki Zirvesi'nde aday ülke statüsü.
+- **2005:** Katılım müzakerelerinin başlaması.
+- **2016:** Göç ve mülteci konusunda AB-Türkiye mutabakatı (18 Mart 2016).
+Müzakereler son yıllarda fiilen ilerlememektedir; güncel durum için AB Bakanlığı ve AB Komisyonu raporlarına bakılmalıdır.
+
+## Farklı Görüşler
+Üyeliği destekleyenler ekonomik ve siyasi reform çıpası olduğunu, karşı çıkanlar egemenlik, kültürel farklılık veya AB'nin iç sorunları gibi gerekçeleri öne sürer. Akademisyenler de ilişkilerin "tam üyelik" yerine "ayrıcalıklı ortaklık" modeli çerçevesinde yürütülmesini tartışmıştır.
+
+## Önemli Kavramlar
+- **Kopenhag Kriterleri, Gümrük Birliği, aday ülke, Şengen, avro, müktesebat**.
+
+@kaynaklar
+- Avrupa Birliği Başkanlığı / Dışişleri Bakanlığı AB sayfaları — https://www.mfa.gov.tr
+- Avrupa Komisyonu Türkiye raporları — https://neighbourhood-enlargement.ec.europa.eu
+- Avrupa Konseyi — https://www.coe.int
