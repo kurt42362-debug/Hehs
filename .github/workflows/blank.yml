@@ -1,8 +1,7 @@
-name: Build APK
+name: APK Derle
 
 on:
   push:
-    branches: [ main, master ]
   workflow_dispatch:
 
 jobs:
@@ -10,55 +9,54 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: ZIP'i aç ve proje klasörünü bul
+      - name: ZIP varsa ac
         run: |
-          set -e
-          if [ -f TurkiyeAnsiklopedisi.zip ]; then
-            unzip -oq TurkiyeAnsiklopedisi.zip
-          fi
+          for z in $(find . -name '*.zip' -not -path './.git/*'); do
+            unzip -oq "$z" -d "$(dirname "$z")"
+          done
 
-          # Düzeltme: Kotlin'de yorum içindeki "/*" iç içe yorum açar
-          F=$(find . -name ContentImporter.kt -not -path './.git/*' | head -1)
-          if [ -n "$F" ]; then
-            sed -i 's#assets/books/\*\.txt#assets/books klasöründeki .txt#' "$F"
-          fi
-
-          APPGRADLE=$(find . -path ./.git -prune -o -path '*/app/build.gradle.kts' -print | head -1)
+      - name: Proje klasorunu bul
+        run: |
+          APPGRADLE=$(find . -path ./.git -prune -o -path '*/app/build.gradle.kts' -print | awk '{print length, $0}' | sort -n | head -1 | cut -d' ' -f2-)
           if [ -z "$APPGRADLE" ]; then
-            echo "HATA: app/build.gradle.kts bulunamadi. Repo yapisi:"
-            find . -path ./.git -prune -o -type f -print | head -80
-            exit 1
+            echo "app/build.gradle.kts bulunamadi"; find . -path ./.git -prune -o -type f -print | head -60; exit 1
           fi
           PROJ=$(dirname "$(dirname "$APPGRADLE")")
-          echo "Proje dizini: $PROJ"
-          ls -la "$PROJ"
-          echo "--- settings.gradle.kts ---"
-          cat "$PROJ/settings.gradle.kts"
+          echo "Proje: $PROJ"
           echo "PROJ=$PROJ" >> "$GITHUB_ENV"
 
-      - name: JDK 17 kur
-        uses: actions/setup-java@v4
+      - name: Kotlin yorum hatasini duzelt
+        run: |
+          python3 - <<'EOF'
+          import re, glob, os
+          proj = os.environ["PROJ"]
+          for f in glob.glob(proj + "/**/*.kt", recursive=True):
+              s = open(f, encoding="utf-8").read()
+              t = re.sub(r'^([ \t]*/\*\*[^\n]*?)/\*(?!\*)', r'\1/ *', s, flags=re.M)
+              if t != s:
+                  open(f, "w", encoding="utf-8").write(t)
+                  print("duzeltildi:", f)
+          EOF
+
+      - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 17
 
-      - name: Android SDK lisanslarını kabul et
+      - name: Android lisanslari
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
 
-      - name: Gradle 8.7 kur
-        uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.7
 
-      - name: Release APK derle
+      - name: APK derle
         working-directory: ${{ env.PROJ }}
         run: gradle :app:assembleRelease --no-daemon --stacktrace
 
-      - name: APK'yı yükle
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: TurkiyeAnsiklopedisi-apk
           path: ${{ env.PROJ }}/app/build/outputs/apk/release/*.apk
