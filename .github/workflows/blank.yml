@@ -1,83 +1,37 @@
-name: Issue'daki Zip'i APK Yap
+name: Build APK
 
 on:
-  issues:
-    types: [opened, edited]
-  issue_comment:
-    types: [created]
-
-permissions:
-  contents: write
-  issues: write
-
-concurrency:
-  group: apk-${{ github.event.issue.number }}
-  cancel-in-progress: true
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
 
 jobs:
   build:
-    if: ${{ github.event.sender.type != 'Bot' && !github.event.issue.pull_request }}
     runs-on: ubuntu-latest
-    timeout-minutes: 40
-    env:
-      GH_TOKEN: ${{ github.token }}
-      NUM: ${{ github.event.issue.number }}
-    steps:
-      - name: Zip bağlantısını bul
-        id: find
-        run: |
-          TEXT=$(gh issue view "$NUM" --repo "$GITHUB_REPOSITORY" --json body,comments --jq '[.body] + [.comments[].body] | join("\n")')
-          URL=$(printf '%s' "$TEXT" | grep -oE 'https://github\.com/[^ )"<>]+\.zip' | tail -1 || true)
-          if [ -z "$URL" ]; then
-            echo "found=false" >> "$GITHUB_OUTPUT"
-            echo "Zip bulunamadı"
-          else
-            echo "found=true" >> "$GITHUB_OUTPUT"
-            echo "url=$URL" >> "$GITHUB_OUTPUT"
-          fi
 
-      - uses: actions/setup-java@v4
-        if: steps.find.outputs.found == 'true'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: JDK 17 kur
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: 17
 
-      - name: Android SDK lisansları
-        if: steps.find.outputs.found == 'true'
-        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+      - name: Android SDK kur
+        uses: android-actions/setup-android@v3
 
-      - uses: gradle/actions/setup-gradle@v4
-        if: steps.find.outputs.found == 'true'
+      - name: Gradle 8.7 kur
+        uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.7'
+          gradle-version: 8.7
 
-      - name: Zip'i indir ve derle
-        id: build
-        if: steps.find.outputs.found == 'true'
-        env:
-          URL: ${{ steps.find.outputs.url }}
-        run: |
-          set -o pipefail
-          mkdir -p "$RUNNER_TEMP/w" && cd "$RUNNER_TEMP/w"
-          curl -fL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -o proje.zip "$URL" \
-            || { echo "Zip indirilemedi. Repo private ise public yapmayı dene." | tee build.log; exit 1; }
-          unzip -q proje.zip -d src || { echo "Zip açılamadı." | tee build.log; exit 1; }
-          SET=$(find src -name 'settings.gradle*' -not -path '*/__MACOSX/*' | head -1)
-          if [ -z "$SET" ]; then echo "settings.gradle bulunamadı (zip içeriği yanlış)." | tee build.log; exit 1; fi
-          cd "$(dirname "$SET")"
-          echo "Proje klasörü: $PWD"
-          if [ -f gradlew ] && [ -f gradle/wrapper/gradle-wrapper.jar ]; then
-            chmod +x gradlew; CMD=./gradlew
-          else
-            CMD=gradle
-          fi
-          $CMD assembleDebug --no-daemon --console=plain --stacktrace 2>&1 | tee "$RUNNER_TEMP/w/build.log"
-          APK=$(find . -path '*outputs/apk/debug/*.apk' | head -1)
-          if [ -z "$APK" ]; then echo "APK üretilmedi." | tee -a "$RUNNER_TEMP/w/build.log"; exit 1; fi
-          cp "$APK" "$RUNNER_TEMP/w/TurkiyeAnsiklopedisi.apk"
+      - name: Release APK derle
+        run: gradle assembleRelease --no-daemon --stacktrace
 
-      - name: APK'yı yayınla ve bildir
-        if: steps.find.outputs.found == 'true' && steps.build.outcome == 'success'
-        run: |
-          TAG="apk-$NUM-$GITHUB_RUN_NUMBER"
-          gh release create "$TAG" "$RUNNER_TEMP/w/TurkiyeAnsiklo
+      - name: APK'yı yükle
+        uses: actions/upload-artifact@v4
+        with:
+          name: TurkiyeAnsiklopedisi-apk
+          path: app/build/outputs/apk/release/*.apk
