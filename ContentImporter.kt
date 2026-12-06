@@ -69,7 +69,7 @@ object PackParser {
 
 class ContentImporter(private val context: Context, private val dao: LibraryDao) {
 
-    /** assets/books/*.txt dosyalarını okur; sürümü yeni olanları veritabanına yazar. */
+    // assets/books klasöründeki .txt dosyalarını okur; sürümü yeni olanları veritabanına yazar.
     suspend fun importAssets() = withContext(Dispatchers.IO) {
         val files = context.assets.list("books").orEmpty().filter { it.endsWith(".txt") }.sorted()
         for (f in files) {
