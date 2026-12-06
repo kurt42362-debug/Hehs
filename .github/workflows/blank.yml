@@ -27,17 +27,31 @@ jobs:
           echo "Proje: $PROJ"
           echo "PROJ=$PROJ" >> "$GITHUB_ENV"
 
-      - name: Kotlin yorum hatasini duzelt
+      - name: Kod duzeltmeleri
         run: |
           python3 - <<'EOF'
           import re, glob, os
           proj = os.environ["PROJ"]
+
+          # 1) Yorum icindeki "/*" (ornek: books/*.txt) Kotlin'de ic ice yorum acar
           for f in glob.glob(proj + "/**/*.kt", recursive=True):
               s = open(f, encoding="utf-8").read()
               t = re.sub(r'^([ \t]*/\*\*[^\n]*?)/\*(?!\*)', r'\1/ *', s, flags=re.M)
               if t != s:
                   open(f, "w", encoding="utf-8").write(t)
-                  print("duzeltildi:", f)
+                  print("yorum duzeltildi:", f)
+
+          # 2) AppSettings: "private set" ile fun setDark/setFontSize JVM imza cakismasi
+          for f in glob.glob(proj + "/**/AppSettings.kt", recursive=True):
+              s = open(f, encoding="utf-8").read()
+              t = s
+              if "applyDark" not in t:
+                  t = re.sub(r'^([ \t]*)fun setDark\(', r'\1@JvmName("applyDark") fun setDark(', t, flags=re.M)
+              if "applyFontSize" not in t:
+                  t = re.sub(r'^([ \t]*)fun setFontSize\(', r'\1@JvmName("applyFontSize") fun setFontSize(', t, flags=re.M)
+              if t != s:
+                  open(f, "w", encoding="utf-8").write(t)
+                  print("AppSettings duzeltildi:", f)
           EOF
 
       - uses: actions/setup-java@v4
