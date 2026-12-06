@@ -13,14 +13,24 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: ZIP'i aç
+        run: |
+          set -e
+          if [ -f TurkiyeAnsiklopedisi.zip ]; then
+            unzip -oq TurkiyeAnsiklopedisi.zip
+          fi
+          PROJ=$(dirname "$(find . -name settings.gradle.kts -not -path './.git/*' | head -1)")
+          echo "Proje dizini: $PROJ"
+          echo "PROJ=$PROJ" >> "$GITHUB_ENV"
+
       - name: JDK 17 kur
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 17
 
-      - name: Android SDK kur
-        uses: android-actions/setup-android@v3
+      - name: Android SDK lisanslarını kabul et
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
 
       - name: Gradle 8.7 kur
         uses: gradle/actions/setup-gradle@v4
@@ -28,10 +38,11 @@ jobs:
           gradle-version: 8.7
 
       - name: Release APK derle
+        working-directory: ${{ env.PROJ }}
         run: gradle assembleRelease --no-daemon --stacktrace
 
       - name: APK'yı yükle
         uses: actions/upload-artifact@v4
         with:
           name: TurkiyeAnsiklopedisi-apk
-          path: app/build/outputs/apk/release/*.apk
+          path: ${{ env.PROJ }}/app/build/outputs/apk/release/*.apk
